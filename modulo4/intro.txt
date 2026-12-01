@@ -16,8 +16,6 @@ En la literatura especializada se utiliza los términos “alfabetización en ci
 
 De este modo, medir la alfabetización en ciencia supondría medir el grado de conocimientos científicos de una persona o una sociedad, lo que se podría hacer mediante un examen de
 
-Página 3 de 8
-
 conocimientos. Sin embargo, medir la alfabetización científica supondría medir también la capacidad para utilizar los conocimientos científicos adquiridos para participar con solvencia en un debate público acerca de cuestiones de relevancia para la comunidad. Además, parte de la alfabetización científica sería también el ser consciente de las fortalezas, sí, pero también de las limitaciones de la ciencia y la tecnología, y poder desarrollar una actitud crítica hacia ellas, que las valore en su justa medida. No solo se trataría de adquirir conocimientos y conocer los métodos científicos, sino también de se consciente de que la ciencia constituye en sí misma una institución social que no se mantiene al margen de las influencias sociales y económicas, que de hecho influyen en sus resultados. Sobre esto, véase el artículo de El Mundo “La mano invisible de la industria en la ciencia”.
 
 Los conceptos de “alfabetización científica” y “alfabetización en ciencia” parecían no resultar adecuados a nuevos planteamientos que se fueron desarrollando a finales de la segunda mitad del siglo XX, y se comenzó a trabajar en el campo de la denominada “Comprensión pública de la ciencia”, o “Public understanding of science”, donde no se ponía el énfasis tanto en la adquisición de conocimientos científicos como en las actitudes de la ciudadanía hacia la ciencia. La revista Public Understanding of Science fue fundada en el año 1992 y en su web declara que está dedicada a cubrir “Todos los aspectos de las interrelaciones entre la ciencia (incluyendo la tecnología y la medicina) y el público”.
@@ -29,8 +27,6 @@ No solo hemos de ser conscientes, por tanto, de que el personal científico no v
 El modelo de déficit cognitivo
 
 Según el punto de vista tradicional, sobre todo el asociado a lo que hemos denominado “alfabetización en ciencia”, aunque no exclusivamente, la finalidad de la alfabetización es la adquisición, por parte de la ciudadanía inexperta, de una serie de conocimientos científicos y técnicos, así como metodológicos. El modelo de déficit cognitivo que es asumido por esta visión incorpora la idea de que las actitudes hacia la ciencia y la tecnología dependen del conocimiento científico y tecnológico, es decir, que si existe rechazo o crítica social hacia la ciencia y la tecnología (como ocurrió por ejemplo en Europa y EEUU los años 60, a raíz de una toma de conciencia generalizada de los riesgos y las consecuencias indeseables de la ciencia y la tecnología) es porque la ciudadanía no posee suficientes conocimientos. Así pues, el modelo de déficit cognitivo consiste en asociar la actitud hacia la ciencia y la tecnología con el conocimiento científico y técnico, y pensar que, a mayor conocimiento de este tipo, mejor será la actitud hacia el mismo. Sin embargo, no ha quedado probado que exista una asociación
-
-Página 4 de 8
 
 Tema: Introducción a la cultura científica
 
@@ -47,8 +43,6 @@ Además, la idea de “cultura científica” admite fácilmente, frente a las d
 ¿De dónde procede el interés porque el conocimiento científico trascienda los límites de la comunidad científica? Vivimos en un momento de desbordamiento tecnocientífico (Méndez Sanz 2007). La ciencia y la tecnología configuran nuestro ser y habitar el mundo. Hay cambios de dimensiones ontológicas en marcha: piénsese por ejemplo en las modificaciones genéticas (Rifkin), las posibilidades del llamado human enhancement o mejora humana mediante modificaciones en nuestro cuerpo, la administración de determinadas sustancias o la fusión con máquinas. En este contexto, como subrayó Hannah Arendt, filósofa política, ya no es posible ningún tipo de democracia real si los ciudadanos y ciudadanas no tienen conocimientos, y no solamente científicos y técnicos, sino muy especialmente conocimientos críticos, es decir, capacidad para evaluar las limitaciones y potencialidades de la ciencia y la tecnología. Sin estos conocimientos críticos, la única alternativa de gobierno parece ser la tecnocracia, una gestoría de expertos asesorados por científicos completamente al margen de la ciudadanía. Para Hannah Arendt (1956) esto supondría el fin efectivo de la política tal y como ella la comprendió, como espacio de acción ciudadana. Que el gobierno esté en manos de un grupo de expertos asesorados por científicos o compuesto de científicos sería excluyente (amplios grupos de población no tendrían voz ni voto) y no garantizaría ninguna objetividad en la toma de decisiones, porque sabemos que ni la ciencia ni los científicos ni los expertos están exentos de intereses y valores. Ser conscientes de ello es el primer paso para identificar qué relaciones de poder se establecen y cómo podemos replantearlas: ésta es una función que la filosofía y otras ciencias humanas y sociales pueden cumplir en un contexto democrático.
 
 La ciencia moderna no nace exactamente como una institución democrática, sino como una institución elitista. La idea ilustrada de la Enciclopedia sí incluía la perspectiva de la importancia de extender los conocimientos científicos al grueso de la población, pero de un modo similar al recogido por el modelo de déficit cognitivo: hay un déficit de conocimientos en la población que hemos de solventar administrándoles una serie de saberes incluidos en manuales. Como ya
-
-Página 5 de 8
 
 hemos visto, la cuestión es más compleja y así se ha ido reconociendo. Para empezar, la ciencia nace en occidente y ha tendido a imponerse sobre otro tipo de conocimientos y técnicas locales que solo últimamente se han venido a reivindicar desde un punto de vista que no sea meramente etnográfico (Mato, 2005). Además, más ciencia no implica automáticamente más tecnología y más bienestar social (o no para todos, desde luego), como defendía el modelo lineal ilustrado. A veces, la ciencia y la tecnología tienen efectos adversos, y siempre tienen implicaciones valorativas, económicas y políticas. La idea de progreso es problemática, tal y como han mostrado autoras como María Mies (2019).
 
@@ -76,8 +70,6 @@ L. Winner, La ballena y el reactor. Madrid, Gedisa, 1987.
 
 Wynne, B. “Public understanding of science research: new horizons or hall of mirrors?”, en Public Understanding of Science, 1 (1992), 37-43.
 
-Página 6 de 8
-
 Tema: Introducción a la cultura científica
 
 Tesis doctoral: Concepto y dimensiones de la cultura científica. Belén Laspra. Universidad de Oviedo, 2015.
@@ -91,7 +83,3 @@ Public Understanding of Science:
 Iniciativas para la colaboración ciudadana en la investigación acerca de la Covid-19:
 
 La importancia de las políticas de publicación en acceso abierto:
-
-Página 7 de 8
-
-Página 8 de 8
