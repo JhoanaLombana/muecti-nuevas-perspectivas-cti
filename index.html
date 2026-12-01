@@ -583,6 +583,7 @@
 
   <!-- BARRA DE REPRODUCTOR DE ESTUDIO PERSISTENTE -->
   <div class="player-bar">
+    <p id="estado-hcm" role="status">Cargando las lecturas del Módulo 4…</p>
     <div class="unit-selector-bar" id="unitSelectorBar"></div>
     <audio id="mainAudio" preload="metadata"></audio>
 
@@ -1180,7 +1181,7 @@
       registrarModoOffline();
       inicializarEstadoGeminiUI();
       configurarEventosAudio();
-      await window.lecturasHerramientasListas;
+      await Promise.all([window.lecturasHerramientasListas, window.lecturasConceptualesListas]);
       const ultimaUnidad = DATA.unidades.findIndex(u => u.numero === progresoLectura.ultimaUnidad);
       const primeraLecturaActual = DATA.unidades.findIndex(u => u.modulo === 3);
       seleccionarUnidad(ultimaUnidad >= 0 ? ultimaUnidad : Math.max(0, primeraLecturaActual));
@@ -1202,7 +1203,7 @@
       try {
         const datos = JSON.parse(localStorage.getItem(CLAVE_PROGRESO_LECTURA) || 'null');
         if (!datos || typeof datos !== 'object') return limpio;
-        const numeros = new Set([...DATA.unidades.map(u => u.numero), 7, 8, 9, 10, 11]);
+        const numeros = new Set([...DATA.unidades.map(u => u.numero), 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]);
         if (numeros.has(datos.ultimaUnidad)) limpio.ultimaUnidad = datos.ultimaUnidad;
         for (const numero of numeros) {
           const seg = datos.posiciones?.[numero];
@@ -1251,6 +1252,7 @@
     function renderBarraUnidades() {
       const bar = document.getElementById('unitSelectorBar');
       const modulos = [
+        [4, 'Módulo 4 · Herramientas conceptuales y metodológicas'],
         [3, 'Módulo 3 · Herramientas CTI'],
         [2, 'Módulo 2 · Nuevas perspectivas'],
         [1, 'Módulo 1 · Historia de la CTI']
@@ -1267,7 +1269,7 @@
         <select id="selModulo">
           ${modulos.map(([numero, titulo]) => `<option value="${numero}" ${numero === moduloActual ? 'selected' : ''}>${titulo}</option>`).join('')}
         </select>
-        <label for="selUnidad">${moduloActual === 3 ? 'Lectura' : 'Unidad'}</label>
+        <label for="selUnidad">${moduloActual >= 3 ? 'Lectura' : 'Unidad'}</label>
         <select id="selUnidad">${opciones.join('')}</select>`;
       bar.querySelector('#selModulo').addEventListener('change', event => {
         const modulo = Number(event.target.value);
@@ -1299,7 +1301,7 @@
 
       renderBarraUnidades();
       document.getElementById('badgeParrafos').textContent = u.parrafos.length;
-      document.getElementById('lblUnidadActual').textContent = u.modulo === 3 ? 'Herramientas CTI · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo_privado
+      document.getElementById('lblUnidadActual').textContent = u.modulo === 4 ? 'Herramientas conceptuales · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo === 3 ? 'Herramientas CTI · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo_privado
         ? 'Historia CTI · Módulo 1: ' + u.titulo_corto : `Unidad ${u.numero}: ${u.titulo_corto}`;
       const descarga = document.getElementById('lnkDescargarMp3');
       descarga.href = encodeURI(u.archivo_mp3);
@@ -1317,7 +1319,7 @@
           ? { unidadNum: u.numero, segundo: progresoLectura.posiciones[u.numero] || 0 } : null;
         audio.dataset.unidadLectura = String(u.numero);
         audio.dataset.fallbackTried = '0';
-        cargarAudioLectura(audio, srcDeseado, u.modulo === 3);
+        cargarAudioLectura(audio, srcDeseado, u.modulo >= 3);
       }
       document.getElementById('lblTiempoTotal').textContent = formatearSegundos(u.duracion_estimada_s);
 
@@ -1548,7 +1550,7 @@
 
       audio.addEventListener('error', () => {
         const u = DATA.unidades[unidadActualIdx];
-        if (!u || u.modulo === 3 || audio.dataset.fallbackTried === '1') return;
+        if (!u || u.modulo >= 3 || audio.dataset.fallbackTried === '1') return;
         audio.dataset.fallbackTried = '1';
         const altNombre = u.archivo_mp3.startsWith('Audiolibro ')
           ? u.archivo_mp3.replace(/^Audiolibro\s+/, '')
@@ -1645,7 +1647,7 @@
           const tFin = (i + 1 < u.parrafos.length)
             ? obtenerTiempoEfectivoParrafo(u, i + 1)
             : dur;
-          if (actual >= tIni && actual < tFin + (u.modulo === 3 ? 0 : 0.15)) {
+          if (actual >= tIni && actual < tFin + (u.modulo >= 3 ? 0 : 0.15)) {
             encontradoIdx = i;
             break;
           }
@@ -3726,7 +3728,7 @@ Cita siempre la página correspondiente.`;
           <div class="panel-box" style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
             <div>
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-                <span class="badge" style="font-size:0.8rem;">${u.modulo === 3 ? 'MÓDULO 3 · ' + escaparHTML(u.etiqueta) : u.modulo_privado ? 'HISTORIA CTI · MÓDULO 1' : 'UNIDAD ' + u.numero}</span>
+                <span class="badge" style="font-size:0.8rem;">${u.modulo === 4 ? 'MÓDULO 4 · ' + escaparHTML(u.etiqueta) : u.modulo === 3 ? 'MÓDULO 3 · ' + escaparHTML(u.etiqueta) : u.modulo_privado ? 'HISTORIA CTI · MÓDULO 1' : 'UNIDAD ' + u.numero}</span>
                 <span style="font-size:0.78rem; color:var(--text-muted);">⏱️ ${mins} min · 📦 ${u.tamano_mb} MB · 🎧 ${Array.isArray(u.puntos_verificados_audio) ? u.puntos_verificados_audio.length : (Number(u.puntos_verificados_audio) || 3)} puntos verificados en audio</span>
               </div>
               <h3 style="font-size:1rem; margin-bottom:6px; color:var(--primary);">${escaparHTML(u.titulo_corto)}</h3>
@@ -4157,5 +4159,6 @@ Cita siempre la página correspondiente.`;
   </script>
   <script src="historia_cti.js"></script>
   <script src="herramientas_cti.js"></script>
+  <script src="herramientas_conceptuales.js"></script>
 </body>
 </html>

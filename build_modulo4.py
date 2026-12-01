@@ -49,7 +49,7 @@ def clean(text):
     lines = []
     for line in text.splitlines():
         line = line.strip()
-        if not line or re.fullmatch(r'\d+', line):
+        if not line or re.fullmatch(r'\d+', line) or re.fullmatch(r'Página\s+\d+\s+de\s+\d+', line, re.I):
             continue
         if re.search(r'https?://|ISSN|Licencia Creative Commons|Consejo Superior de Investigaciones|Revista Luciérnaga|Año 6, Edición|ARBOR CLXXXI|Universidades coordinadoras', line, re.I):
             continue
@@ -62,6 +62,7 @@ def clean(text):
 def extract(name, skip, columns):
     pdf = make_pdf(name)
     document = fitz.open(pdf)
+    assert len(document) > skip, f'Invalid or truncated PDF: {pdf}'
     segments = []
     for number in range(skip, len(document)):
         page = document[number]
@@ -116,7 +117,8 @@ async def main():
     readings = []
     manifest = ROOT / 'lecturas.json'
     if manifest.exists():
-        readings = json.loads(manifest.read_text(encoding='utf-8'))['readings']
+        existing = json.loads(manifest.read_text(encoding='utf-8'))
+        readings = existing['readings'] if existing.get('audioVersion') == 2 else []
     for index, (name, unit, title, skip, columns) in enumerate(READINGS):
         if any(r['id'] == name for r in readings) and (ROOT / (name + '.mp3')).exists():
             continue
@@ -141,7 +143,7 @@ async def main():
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(listing), '-c', 'copy', str(output)], check=True)
         subprocess.run(['ffmpeg', '-v', 'error', '-xerror', '-i', str(output), '-f', 'null', '-'], check=True)
         readings.append({'id': name, 'numero': index + 12, 'unit': unit, 'title': title, 'pages': pages, 'segments': segments, 'tamano_mb': round(output.stat().st_size / 1048576, 1)})
-        (ROOT / 'lecturas.json').write_text(json.dumps({'format': 'muecti-hcm-v1', 'readings': readings}, ensure_ascii=False), encoding='utf-8')
+        (ROOT / 'lecturas.json').write_text(json.dumps({'format': 'muecti-hcm-v1', 'audioVersion': 2, 'readings': readings}, ensure_ascii=False), encoding='utf-8')
         subprocess.run(['git', 'add', str(ROOT / (name + '.mp3')), str(ROOT / (name + '.txt')), str(ROOT / 'lecturas.json'), str(SOURCES / (name + '.pdf'))], check=True)
         subprocess.run(['git', 'commit', '-m', 'Generate and validate module 4 audio: ' + name], check=True)
         subprocess.run(['git', 'push', 'origin', 'HEAD:codex/modulo4-verificacion'], check=True)

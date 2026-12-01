@@ -1,11 +1,11 @@
-const CORE_CACHE = 'muecti-core-restored-20261113';
+const CORE_CACHE = 'muecti-core-modulo4-20261201';
 const UNIT_CACHE = 'muecti-unidades-v1';
 
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CORE_CACHE);
     await cache.addAll([
-      './index.html', './datos_unidades.js', './historia_cti.js', './herramientas_cti.js', './manifest.webmanifest', './icon.svg',
+      './index.html', './datos_unidades.js', './herramientas_conceptuales.js', './modulo4/lecturas.json', './historia_cti.js', './herramientas_cti.js', './manifest.webmanifest', './icon.svg',
       './vendor/pdfjs/pdf.min.mjs', './vendor/pdfjs/pdf.worker.min.mjs'
     ]);
     await self.skipWaiting();

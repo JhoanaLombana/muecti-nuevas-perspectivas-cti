@@ -26,3 +26,22 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python build_modulo4.py
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser verification
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Verify playback and existing modules
+        run: |
+          python -m http.server 8765 > /tmp/muecti-http.log 2>&1 &
+          node verify_modulo4.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: modulo4-verificacion
+          path: |
+            modulo4-verificacion.json
+            modulo4-mobile.png
