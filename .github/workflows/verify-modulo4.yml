@@ -1,0 +1,26 @@
+name: Verify MUECTI audio generation
+on:
+  push:
+    branches: [codex/modulo4-verificacion]
+    paths: [.github/workflows/verify-modulo4.yml]
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install edge-tts
+      - name: Verify approved Elvira voice
+        run: |
+          edge-tts --voice es-ES-ElviraNeural --rate=+0% --text "Módulo cuatro. Herramientas conceptuales y metodológicas. Cultura científica e innovación." --write-media muestra.mp3 --write-subtitles muestra.srt
+          ffmpeg -v error -xerror -i muestra.mp3 -f null -
+      - uses: actions/upload-artifact@v4
+        with:
+          name: muestra-elvira-modulo4
+          path: |
+            muestra.mp3
+            muestra.srt
