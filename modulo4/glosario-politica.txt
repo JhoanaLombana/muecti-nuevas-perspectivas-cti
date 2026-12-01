@@ -1,0 +1,93 @@
+Glosario de conceptos clave
+
+Asesoramiento científico
+
+Conjunto de procesos mediante los cuales expertos, comités científicos o instituciones especializadas proporcionan evidencia, análisis o recomendaciones a responsables públicos para la toma de decisiones, tanto mediante mecanismos formales como informales.
+
+Autonomía científica
+
+Principio según el cual la comunidad científica debe tener libertad para definir agendas, métodos y estándares propios, con mínima interferencia política o económica.
+
+Ciencia básica o fundamental
+
+Actividad orientada a la generación de conocimiento sin una aplicación inmediata prevista, considerada como la base del modelo lineal de política científica.
+
+Ciencia aplicada
+
+Investigación orientada a resolver problemas prácticos o desarrollar aplicaciones específicas, sirviendo de puente entre investigación básica y desarrollo tecnológico.
+
+Ciencia posnormal
+
+Enfoque que plantea que, ante alta incertidumbre, valores en disputa y decisiones urgentes, la producción de conocimiento requiere participación ampliada y nuevos criterios de calidad.
+
+Co-producción
+
+Idea según la cual ciencia y sociedad se configuran mutuamente, de modo que los conocimientos y las políticas se producen en interacción.
+
+Demanda social de ciencia
+
+Expectativas y necesidades que distintos actores sociales proyectan sobre el sistema científico, influyendo en agendas, orientaciones y legitimidad.
+
+Economía del cambio tecnológico
+
+Campo que estudia cómo se generan, difunden y utilizan tecnologías, así como su papel en el desarrollo económico.
+
+Enfoque evolucionista del cambio tecnológico
+
+Perspectiva que entiende la innovación como proceso histórico y dependiente de capacidades, rutinas, aprendizaje e instituciones.
+
+Fallo de mercado
+
+Situación en la que el mercado no financia adecuadamente actividades socialmente beneficiosas, como la I+D, debido a externalidades, riesgos o información imperfecta.
+
+Fallo sistémico
+
+Limitaciones estructurales del sistema científico o de innovación, como baja articulación entre actores, capacidades insuficientes o instituciones débiles.
+
+Gobernanza científica
+
+Conjunto de instituciones, normas y procesos que organizan, coordinan y regulan la actividad científica.
+
+Marco lineal de la ciencia
+
+Modelo clásico que describe un proceso secuencial desde investigación básica hasta innovación, muy influyente durante el siglo XX.
+
+Misiones
+
+Enfoque de política científica que orienta esfuerzos de investigación e innovación hacia la resolución de grandes retos sociales.
+
+Organismos públicos de investigación (OPI)
+
+Instituciones estatales dedicadas a la investigación científica y con mandatos especializados.
+
+Participación pública en ciencia
+
+Prácticas que involucran a actores no expertos en procesos de deliberación, evaluación o priorización científica.
+
+Policy mix
+
+Combinación de instrumentos de política científica y tecnológica que interactúan entre sí para producir efectos agregados.
+
+Política científica
+
+Conjunto de estrategias, instituciones e instrumentos orientados a promover, estructurar y regular la investigación científica.
+
+Política de innovación
+
+Intervenciones orientadas a estimular la adopción, difusión y producción de tecnología en sectores productivos o sociales.
+
+RRI – Responsible Research and Innovation
+
+Enfoque que promueve una ciencia abierta, participativa, ética, anticipatoria y alineada con valores sociales.
+
+Sistema de innovación
+
+Modelo que entiende la producción de conocimiento y tecnología como resultado de la interacción entre múltiples actores e instituciones.
+
+STS / CTS
+
+Campo interdisciplinar que estudia la construcción social de la ciencia y la tecnología y sus implicaciones sociales.
+
+Triple hélice
+
+Modelo que describe la interacción entre universidad, empresa y Estado en la producción de conocimiento y desarrollo.
