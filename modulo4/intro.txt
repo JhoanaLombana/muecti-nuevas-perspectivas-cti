@@ -1,0 +1,97 @@
+Tema: Introducción a la cultura científica
+
+1. Introducción
+
+El objetivo de este tema es plantear la cuestión de la cultura científica en el marco de las relaciones y la imbricación de la ciencia y la tecnología en la sociedad en toda su complejidad. Desde un punto de vista simplista se podría pensar que la cultura científica consiste en un corpus de conocimientos que los científicos expertos pueden enseñar a la ciudadanía lega. Veremos, sin embargo, que la cuestión no es tan sencilla. Como hace décadas que ponen de manifiesto los Estudios Sociales de la Ciencia, la ciencia y la tecnología no están al margen de intereses e influencias sociales; en los últimos años los científicos/as y tecnólogo/as son cada vez más conscientes de que sus investigaciones y diseños artefactuales reciben diferentes tipos de influencias de la sociedad en la que tienen lugar. Ejemplos claros son la financiación de los estudios, el hecho de que determinadas políticas públicas favorezcan unas líneas de investigación y no otras, etc. Más aún, como prueban algunos de los textos que veremos en este tema, los científicos/as y tecnólogos/as se muestran cada vez más abiertos a la idea de que existen conocimientos “no expertos” o no incluidos en el corpus científico que son susceptibles de entrar en diálogo con saberes científicos, e incluso de que la ciudadanía colabore de diferentes modos con las investigaciones, como quedó mostrado en aquellos proyectos que han ofrecido la posibilidad de involucrar a personas voluntarias en la investigación de la Covid-19.
+
+De esta manera, la idea de “democratizar” la ciencia adquiere nuevas dimensiones: ya no se trata solamente de garantizar el acceso de los ciudadanos/as a los sistemas educativos, sino también de (1) aceptar que la ciencia está plenamente implantada en la sociedad y de ella recibe sus influencias, de (2) averiguar qué tipo de ciencia se enseña y cómo (si es una mera acumulación de conocimientos que el sujeto es incapaz de aplicar o si realmente influye en su percepción de las ventajas y los riesgos de la tecnociencia y lo capacita para tomar decisiones personales y políticas informadas), de (3) reconocer que existen corpus de conocimientos no asimilados a la ciencia tal y como la conocemos que pueden llegar a enriquecerla, y de (4) valorar la importancia de la colaboración ciudadana en investigaciones en curso.
+
+En sociedades tecnocientíficas como las actuales, adquirir una cultura científica es crucial para poder ser un ciudadano/a activo en un contexto democrático, pero también para tener la posibilidad de reivindicar los propios derechos e incluso influir en la apertura de determinadas líneas de investigación de interés social, como puede ser el caso de las asociaciones de pacientes, que se convierten en agentes políticos y también científicos, que logran a veces iniciar y financiar trabajos de investigación que respondan a sus necesidades y demandas.
+
+2. Conceptos básicos
+
+Alfabetización en ciencia y alfabetización científica
+
+En la literatura especializada se utiliza los términos “alfabetización en ciencia” (“science literacy”) y “alfabetización científica” (scientific literacy”), en algunos casos indistintamente e, incluso, como sinónimos, aunque se han señalado diferencias entre ambos que van más allá del matiz. La “alfabetización en ciencia” remite, en general, a la adquisición de un corpus de conocimientos y métodos científicos, mientras que la “alfabetización científica” incluye esta misma adquisición de conocimientos y métodos científicos, pero conlleva una mayor consciencia de la relevancia que la adquisición de esos conocimientos y métodos tienen para la participación política y cívica de los ciudadanos en la toma de decisiones en ciencia y tecnología. Es decir, la idea que encierra el concepto de “alfabetización científica” es que el conocimiento científico adquirido en el proceso de alfabetización tiene una función pública, política y social, relevante para la buena marcha de las democracias.
+
+De este modo, medir la alfabetización en ciencia supondría medir el grado de conocimientos científicos de una persona o una sociedad, lo que se podría hacer mediante un examen de
+
+Página 3 de 8
+
+conocimientos. Sin embargo, medir la alfabetización científica supondría medir también la capacidad para utilizar los conocimientos científicos adquiridos para participar con solvencia en un debate público acerca de cuestiones de relevancia para la comunidad. Además, parte de la alfabetización científica sería también el ser consciente de las fortalezas, sí, pero también de las limitaciones de la ciencia y la tecnología, y poder desarrollar una actitud crítica hacia ellas, que las valore en su justa medida. No solo se trataría de adquirir conocimientos y conocer los métodos científicos, sino también de se consciente de que la ciencia constituye en sí misma una institución social que no se mantiene al margen de las influencias sociales y económicas, que de hecho influyen en sus resultados. Sobre esto, véase el artículo de El Mundo “La mano invisible de la industria en la ciencia”.
+
+Los conceptos de “alfabetización científica” y “alfabetización en ciencia” parecían no resultar adecuados a nuevos planteamientos que se fueron desarrollando a finales de la segunda mitad del siglo XX, y se comenzó a trabajar en el campo de la denominada “Comprensión pública de la ciencia”, o “Public understanding of science”, donde no se ponía el énfasis tanto en la adquisición de conocimientos científicos como en las actitudes de la ciudadanía hacia la ciencia. La revista Public Understanding of Science fue fundada en el año 1992 y en su web declara que está dedicada a cubrir “Todos los aspectos de las interrelaciones entre la ciencia (incluyendo la tecnología y la medicina) y el público”.
+
+Poco a poco, se fue modificando el modo en que se entiende que la ciencia debe ser enseñada, comprendida y apropiada por parte de la ciudadanía. Más allá de la “Comprensión pública de la ciencia” hablamos de un compromiso de la ciudadanía con la ciencia y la tecnología y su apreciación de la importancia de ambas, pero también se incluye poco a poco la idea de que existe un corpus de conocimiento “no experto” de diversos tipos y en diversos ámbitos que la ciencia no debería despreciar, minusvalorar ni tampoco apropiarse de él si se produjera un verdadero “diálogo de saberes”. Pensemos, por ejemplo, en el conocimiento y tecnologías agrarias utilizadas por el campesinado, que les han permitido cultivar la tierra y sobrevivir durante milenios de un modo sostenible. Desde este punto de vista, la retroalimentación entre la ciencia y la sociedad debería darse durante todo el proceso de investigación científica, y no solo al final (Wynne, 1992), sabiendo que la tecnociencia no es neutral valorativa ni políticamente, y que, si no existe una reflexión ciudadana vinculante acerca de estos valores, se acabarán imponiendo los intereses de los grupos más poderosos y/o caeremos en el “sonambulismo tecnológico” (Winner, 1987).
+
+No solo hemos de ser conscientes, por tanto, de que el personal científico no vive e investiga en una torre de marfil, ajeno a intereses económicos, sociales y personales, sino también de que existen conocimientos otros, que son susceptibles de entrar en diálogo con los saberes científicos. Un caso interesante es el de la agroecología, que estudia el corpus de conocimientos, tecnologías y técnicas usadas por el campesinado en base al sistema de prueba y error y que, habiéndole proporcionado formas de vida sostenibles, han sido tradicionalmente despreciadas por la imposición de concepciones de la ciencia ilustradas que han sido a menudo impuestas de arriba abajo. Sobre el papel de un tipo de educación “científica”, desconectada de la cultura campesina en el desmantelamiento y fin del mundo rural se pueden ver las reflexiones de Simone Weil (teóricas) o las contribuciones del antropólogo Adolfo García en Antropología de Asturias (Adolfo García Martínez 2011), para el caso asturiano. En relación a esta temática, trabajaremos en esta unidad el artículo de Carolina Vera.
+
+El modelo de déficit cognitivo
+
+Según el punto de vista tradicional, sobre todo el asociado a lo que hemos denominado “alfabetización en ciencia”, aunque no exclusivamente, la finalidad de la alfabetización es la adquisición, por parte de la ciudadanía inexperta, de una serie de conocimientos científicos y técnicos, así como metodológicos. El modelo de déficit cognitivo que es asumido por esta visión incorpora la idea de que las actitudes hacia la ciencia y la tecnología dependen del conocimiento científico y tecnológico, es decir, que si existe rechazo o crítica social hacia la ciencia y la tecnología (como ocurrió por ejemplo en Europa y EEUU los años 60, a raíz de una toma de conciencia generalizada de los riesgos y las consecuencias indeseables de la ciencia y la tecnología) es porque la ciudadanía no posee suficientes conocimientos. Así pues, el modelo de déficit cognitivo consiste en asociar la actitud hacia la ciencia y la tecnología con el conocimiento científico y técnico, y pensar que, a mayor conocimiento de este tipo, mejor será la actitud hacia el mismo. Sin embargo, no ha quedado probado que exista una asociación
+
+Página 4 de 8
+
+Tema: Introducción a la cultura científica
+
+entre las actitudes negativas hacia la ciencia y la tecnología y la falta de conocimientos en este ámbito (Cerezo, 2005). Más bien se han señalado ejemplos de relación inversa (Cerezo, 2005, nota 3).
+
+El modelo de déficit cognitivo demuestra así ser erróneo. De hecho, un mejor y más profundo conocimiento de la ciencia y la tecnología, su imbricación en la sociedad y sus limitaciones debería incluir el reconocimiento de los riesgos, impactos negativos e incertidumbre que conlleva (Cerezo, 2005), algo que no suele reflejarse en las encuestas sobre cultura científica. Además de esto, como subraya el mismo autor, no se incluyen tradicionalmente contenidos de las ciencias humanas y sociales a la hora de evaluar, por parte de las instituciones, la cultura científica de una población.
+
+Cultura científica
+
+La cultura científica incluye lo que antes denominamos “alfabetización en ciencia” y “alfabetización científica”, aunque desde un punto de vista algo diferente, que tiene en cuenta, generalmente, las críticas al modelo de déficit cognitivo. La cultura científica incluye, así, un conjunto de conocimientos científicos y tecnológicos, los contenidos de la ciencia y la tecnología y una comprensión de sus métodos, pero entendiendo que los ciudadanos y ciudadanas no simplemente memorizan una información contenida en un manual o libro de texto, sino que acceden a esos conocimientos apropiándose de ellos, haciéndolos suyos de un modo crítico (es decir, conociendo sus limitaciones y posibles consecuencias adversas tanto como sus ventajas y su implantación social), siendo capaces de aplicarlos en su vida diaria o de valerse de ellos y de tenerlos en cuenta en debates públicos para la toma de decisiones. Pensamos así en el marco de una posible democracia participativa en la que la toma de decisiones políticas no venga impuesta por un gobierno autoritario, sino que la participación ciudadana sea real y efectiva.
+
+Además, la idea de “cultura científica” admite fácilmente, frente a las denominaciones anteriores, la concepción de la ciencia como un proceso paralelo a otros que contribuyen también a la “cultura” de una sociedad dada (también son esferas culturales, por ejemplo, el arte, la economía o la política) y como un conjunto de saberes que no vienen automáticamente dados, sino que tienen una relación con determinadas relaciones de poder, como mostró Foucault, cuyo desarrollo depende del contexto histórico y social en el que emergen y cuyas consecuencias tienen fuertes implicaciones en la vida de las personas a todos los niveles.
+
+¿De dónde procede el interés porque el conocimiento científico trascienda los límites de la comunidad científica? Vivimos en un momento de desbordamiento tecnocientífico (Méndez Sanz 2007). La ciencia y la tecnología configuran nuestro ser y habitar el mundo. Hay cambios de dimensiones ontológicas en marcha: piénsese por ejemplo en las modificaciones genéticas (Rifkin), las posibilidades del llamado human enhancement o mejora humana mediante modificaciones en nuestro cuerpo, la administración de determinadas sustancias o la fusión con máquinas. En este contexto, como subrayó Hannah Arendt, filósofa política, ya no es posible ningún tipo de democracia real si los ciudadanos y ciudadanas no tienen conocimientos, y no solamente científicos y técnicos, sino muy especialmente conocimientos críticos, es decir, capacidad para evaluar las limitaciones y potencialidades de la ciencia y la tecnología. Sin estos conocimientos críticos, la única alternativa de gobierno parece ser la tecnocracia, una gestoría de expertos asesorados por científicos completamente al margen de la ciudadanía. Para Hannah Arendt (1956) esto supondría el fin efectivo de la política tal y como ella la comprendió, como espacio de acción ciudadana. Que el gobierno esté en manos de un grupo de expertos asesorados por científicos o compuesto de científicos sería excluyente (amplios grupos de población no tendrían voz ni voto) y no garantizaría ninguna objetividad en la toma de decisiones, porque sabemos que ni la ciencia ni los científicos ni los expertos están exentos de intereses y valores. Ser conscientes de ello es el primer paso para identificar qué relaciones de poder se establecen y cómo podemos replantearlas: ésta es una función que la filosofía y otras ciencias humanas y sociales pueden cumplir en un contexto democrático.
+
+La ciencia moderna no nace exactamente como una institución democrática, sino como una institución elitista. La idea ilustrada de la Enciclopedia sí incluía la perspectiva de la importancia de extender los conocimientos científicos al grueso de la población, pero de un modo similar al recogido por el modelo de déficit cognitivo: hay un déficit de conocimientos en la población que hemos de solventar administrándoles una serie de saberes incluidos en manuales. Como ya
+
+Página 5 de 8
+
+hemos visto, la cuestión es más compleja y así se ha ido reconociendo. Para empezar, la ciencia nace en occidente y ha tendido a imponerse sobre otro tipo de conocimientos y técnicas locales que solo últimamente se han venido a reivindicar desde un punto de vista que no sea meramente etnográfico (Mato, 2005). Además, más ciencia no implica automáticamente más tecnología y más bienestar social (o no para todos, desde luego), como defendía el modelo lineal ilustrado. A veces, la ciencia y la tecnología tienen efectos adversos, y siempre tienen implicaciones valorativas, económicas y políticas. La idea de progreso es problemática, tal y como han mostrado autoras como María Mies (2019).
+
+En una fecha tan temprana como 1934, el filósofo pragmatista norteamericano John Dewey publicó su artículo “The Supreme Intellectual Obligation”, donde introducía algunas de estas inquietudes. Asume en él que la ciencia tiene un nuevo impacto social, enorme, y que la respuesta a esto no debe ser la reaccionaria, la vuelta atrás en ciencia, sino una “más amplia extensión de las aplicaciones del conocimiento y la inteligencia” (Dewey 1934), algo que debe ir en la dirección de la curación, pero también de la prevención. En este sentido, la enseñanza de la ciencia no debería centrarse solamente formar a unos pocos especialistas, sino en influir a gran escala en la ciudadanía para que adopten la actitud científica por excelencia: la apertura de mente (open-mindedness), integridad intelectual, observación e interés en contrastar sus opiniones y creencias (Dewey, 1934). A esto denomina Dewey la “actitud científica”. Por supuesto, no quiere decir que todos los científicos tengan esta actitud, sino más bien que es el ideal de la actitud científica. Él defiende que la escuela es un lugar idóneo para transmitir esta actitud, puesto que la infancia es la época en que mejor predispuestos estamos para ella. Creo que la clave de este asunto está en educar en la libertad de pensamiento; lo cual requiere un trabajo de esfuerzo, de adquisición de conocimientos, de reflexión crítica, de apertura de mente, curiosidad y cierta humildad, la de admitir que podemos estar equivocados, todos ellos valores que sin duda fomentarían una cultura ciudadana democrática.
+
+Una de las principales razones por las que es importante adquirir una cultura científica en este sentido, si pensamos al margen del argumento economicista (formar a los niños y niñas para que sean económicamente productivos en el marco de un sistema capitalista), es la siguiente: ser capaces de expresar las propias necesidades, de reivindicar los propios derechos, de posicionarse como sujeto activo políticamente porque puede evaluar las opciones disponibles, elaborar, defender y estar dispuesto a modificar sus propias ideas, tener recursos para desarrollar la propia creatividad y tomar mejores decisiones en aspectos personales de la propia vida y en la sociedad. Como dijo la filósofa francesa Simone Weil a los obreros a los que impartía un curso en 1927-1928, “Si sólo una elite participa realmente en el pensamiento humano, esa élite forma un grupo superior al que pertenece de manera natural el poder”, y añadió posteriormente, cuando explicaba el contenido del curso “No se dirá nada que estéis obligados a creer” (Weil, 2007). Esa es la actitud científica: no estáis obligadas a creer nada, tomad el poder de usar el lenguaje (también el científico-técnico), sacad vuestras propias conclusiones y sed agentes activos de la vida social y política.
+
+3. Bibliografía
+
+a. Bibliografía general
+
+Arendt, H. The Human Condition. Chicago, The University of Chicago Press, 1998.
+
+García Martínez, A. Antropología de Asturias II. Oviedo, KRK, 2011.
+
+Méndez Sanz, J. A. “Más allá del gestell. Tecnología y voluntad”. Eikasía, 11 (2007), 1-52.
+
+Miller, J. “Scientific Literacy: a Conceptual and Empirical Review”, en Daedalus, 112, 2 (1983), 29-48.
+
+Rifkin, R., El siglo de la biotecnología. Barcelona, Crítica, 1999.
+
+Weil, S. Escritos históricos y políticos (1929-1939). Madrid, Trotta, 2007.
+
+L. Winner, La ballena y el reactor. Madrid, Gedisa, 1987.
+
+Wynne, B. “Public understanding of science research: new horizons or hall of mirrors?”, en Public Understanding of Science, 1 (1992), 37-43.
+
+Página 6 de 8
+
+Tema: Introducción a la cultura científica
+
+Tesis doctoral: Concepto y dimensiones de la cultura científica. Belén Laspra. Universidad de Oviedo, 2015.
+
+4. Enlaces de interés
+
+Revista Iberoamericana de Ciencia, Tecnología y Sociedad:
+
+Public Understanding of Science:
+
+Iniciativas para la colaboración ciudadana en la investigación acerca de la Covid-19:
+
+La importancia de las políticas de publicación en acceso abierto:
+
+Página 7 de 8
+
+Página 8 de 8
