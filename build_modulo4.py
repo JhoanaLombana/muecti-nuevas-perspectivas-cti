@@ -5,6 +5,9 @@ import re
 import subprocess
 from pathlib import Path
 
+import imageio_ffmpeg
+from mutagen.mp3 import MP3
+FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
 import edge_tts
 import fitz
 from docx import Document
@@ -51,10 +54,11 @@ def clean(text):
         line = line.strip()
         if not line or re.fullmatch(r'\d+', line) or re.fullmatch(r'Página\s+\d+\s+de\s+\d+', line, re.I):
             continue
-        if re.search(r'https?://|ISSN|Licencia Creative Commons|Consejo Superior de Investigaciones|Revista Luciérnaga|Año 6, Edición|ARBOR CLXXXI|Universidades coordinadoras', line, re.I):
+        if re.search(r'ISSN|Licencia Creative Commons|Consejo Superior de Investigaciones|Revista Luciérnaga|Año 6, Edición|ARBOR CLXXXI|Universidades coordinadoras', line, re.I):
             continue
         if re.fullmatch(r'Herramientas conceptuales y metodológicas|Máster en Estudios de la Ciencia, la Tecnología y la Innovación', line, re.I):
             continue
+        line = re.sub(r'https?://\S+', '', line).strip()
         lines.append(line)
     return re.sub(r'\s+', ' ', ' '.join(lines)).strip()
 
@@ -131,7 +135,7 @@ async def main():
         for position, segment in enumerate(segments):
             target = parts / f'{position:04d}.mp3'
             marks = await synthesize_segment(segment['text'], target)
-            duration = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', str(target)], text=True))
+            duration = MP3(str(target)).info.length
             segment.update(start=round(elapsed, 6), end=round(elapsed + duration, 6))
             words = segment['text'].split()
             if len(marks) == len(words):
@@ -140,8 +144,8 @@ async def main():
         listing = parts / 'concat.txt'
         listing.write_text('\n'.join("file '" + p.name + "'" for p in sorted(parts.glob('*.mp3'))), encoding='utf-8')
         output = ROOT / (name + '.mp3')
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(listing), '-c', 'copy', str(output)], check=True)
-        subprocess.run(['ffmpeg', '-v', 'error', '-xerror', '-i', str(output), '-f', 'null', '-'], check=True)
+        subprocess.run([FFMPEG, '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(listing), '-c', 'copy', str(output)], check=True)
+        subprocess.run([FFMPEG, '-v', 'error', '-xerror', '-i', str(output), '-f', 'null', '-'], check=True)
         readings.append({'id': name, 'numero': index + 12, 'unit': unit, 'title': title, 'pages': pages, 'segments': segments, 'tamano_mb': round(output.stat().st_size / 1048576, 1)})
         (ROOT / 'lecturas.json').write_text(json.dumps({'format': 'muecti-hcm-v1', 'audioVersion': 2, 'readings': readings}, ensure_ascii=False), encoding='utf-8')
         subprocess.run(['git', 'add', str(ROOT / (name + '.mp3')), str(ROOT / (name + '.txt')), str(ROOT / 'lecturas.json'), str(SOURCES / (name + '.pdf'))], check=True)
