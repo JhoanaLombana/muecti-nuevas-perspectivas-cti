@@ -1,0 +1,98 @@
+2.2 Sistemas de Innovación
+Fuente: https://studium26.usal.es/mod/page/view.php?id=171802
+
+2.2.1 Origen y Evolución del Sistema Nacional de Innovación
+
+Antes de iniciar la sección os queremos proponer que reviséis el siguiente vídeo en el que se hace una breve introducción al concepto de Sitema de Innovación, idea actual y clave que se emplea por infinidad de gobiernos para poder dar  contenido sistematizado a las actividades de I+D e innovación del territorio. Esperamos que os resulte de utilidad.
+
+Enlace a la descarga del vídeo:
+
+Play Video
+
+En las últimas décadas del siglo XX se asistió a una creciente preocupación por el descubrimiento de nuevas tecnologías y por su aplicación a la mejora y al incremento de la productividad de los procesos productivos. Las economías que han hecho de los procesos de generación de I+D e innovaciones algo cotidiano han conseguido acelerar sus tasas de crecimiento y abrir una brecha tecnológica respecto a países que, en este sentido, son menos activos (OCDE, 1991). Este hecho no es solamente aplicable, hoy en día, a los países desarrollados, sino también a aquellas economías que hasta hace poco eran consideradas como países en vías de desarrollo (Corea, Taiwan, Brasil, China) y que hoy se encuentran entre los países que marcan la frontera del conocimiento en una gran cantidad de disciplinas (Lee y Kim, 2011; Lee et al., 2002). La característica principal de los descubrimientos modernos es que el conocimiento que llevan aparejado se retroalimenta y da lugar a un círculo virtuoso de creación de nuevo conocimiento (Castells, 1997).
+
+La búsqueda de soluciones para incorporar la innovación tecnológica a las políticas de crecimiento ha dado lugar a una extensa corriente de estudios en torno al fenómeno innovador. El reconocimiento del componente institucional como una variable clave para explicar los procesos de cambio tecnológico y su impacto en el desarrollo económico constituye uno de los principales aportes de los economistas evolucionistas y es, al mismo tiempo, uno de los aspectos que los neo-schumpeterianos han echado en falta en la obra de Schumpeter. A partir del análisis de este elemento, se ha desarrollado toda una línea de pensamiento, que tiene como uno de sus enfoques más representativos el relacionado con los Sistemas de Innovación (SI). Esta noción fue concebida a finales de los años 70 y estructurada a principios de los 90 (Freeman, 1987; Lundvall, 1988; Nelson, 1993).
+
+El enfoque de sistema de innovación (SI) integra algunos de los elementos más característicos de la corriente evolucionista y aborda el análisis de aspectos poco tratados en los planteamientos neoclásicos tradicionales. La consideración de la innovación como un proceso dinámico y social basado en el aprendizaje y en la interacción entre los diversos agentes, así como el reconocimiento del carácter endógeno del cambio tecnológico y la capacidad del propio sistema económico para controlarlo y dirigirlo, son algunas de las características fundamentales de este enfoque. De dichas características, se deriva una relación de causalidad mutua entre las instituciones, la economía y la tecnología que está más acorde con la complejidad inherente a los procesos de innovación.
+
+Este enfoque no sólo afianza aún más la visión de un cambio tecnológico “desincorporado”, basado en la creación y difusión de conocimientos, sino que además destaca el valor de las interacciones entre las empresas y las diferentes instituciones sociales como factor determinante de la innovación. De esta forma, el cambio tecnológico no sólo es endógeno respecto a la empresa, sino también respecto al sistema económico en general.
+
+Pero el concepto no hubiera tenido un desarrollo tan notable de no haber sido por la fructífera colaboración de los investigadores antes citados con organizaciones supranacionales, como la OCDE o la Comunidad Europea. Ello ha sido debido a la utilidad que este enfoque ha demostrado tener como herramienta para analizar y comparar procesos de innovación en diferentes niveles de agregación (nacional, regional, sectorial), así como por su ayuda a la hora de definir instrumentos de intervención gubernamental, aspectos ambos de enorme interés para ambas organizaciones (OCDE, 1992, 1997). De esta forma, el enfoque de sistema de innovación ha llegado a convertirse en uno de los más importantes dentro de la teoría de la innovación y uno de los que tiene más proyección de desarrollo futuro (Edquist, 2005).
+
+ 
+
+2.2.2 Definiciones, Aproximaciones y Ámbito de Aplicación
+
+
+Distintos autores han definido lo que es un Sistema de Innovación, generalmente aplicado a un “Sistema Nacional de Innovación”, SNI:
+
+ 
+
+“...la red de instituciones en los sectores público y privado cuyas actividades e interacciones inician, importan, modifican y difunden nuevas tecnologías” (Freeman, 1987).
+
+​
+
+“.... los elementos y relaciones que interactúan en la producción, difusión y uso de conocimientos nuevos y económicamente útiles.... y se localizan dentro o en las fronteras de un Estado” (Lundvall, 1992).
+
+
+“... una serie de instituciones cuya interacción determina la capacidad innovadora.... de las empresas de un país”. (Nelson, 1993).
+
+“... las instituciones nacionales, sus estructuras de incentivos y sus competencias que determinan la velocidad y la dirección del aprendizaje tecnológico (o el volumen y composición de las actividades generadoras de cambio) en un país”. (Patel y Pavitt, 1994).
+
+
+“.... la serie de instituciones que conjuntamente o de forma individual contribuyen al desarrollo y difusión de nuevas tecnologías y que proporcionan el marco en el cual los gobiernos forman e implementan políticas para influir en el proceso de innovación. Por tanto, es un sistema de instituciones interconectadas para crear, almacenar y transferir el conocimiento, competencias y artefactos que definen las nuevas tecnologías”. (Metcalfe, 1995).
+
+
+“... todos los factores -económicos, sociales, políticos, organizacionales y otros- que influyen en el desarrollo, difusión y uso de innovaciones” (Edquist, 1997). Este autor concluye que la aproximación a los Sistemas de Innovación se refiere a los “determinantes” de la innovación, no a sus “consecuencias” (crecimiento, empleo, etc.).
+
+Como es posible observar, entre las definiciones anteriores se distinguen dos corrientes de pensamiento.
+
+1) Por un lado, la de aquellos autores que abogan por una concepción simplificada del concepto (e.g. Freeman, Nelson, Lundvall).
+
+2) Los autores que ponen un mayor énfasis en las complejidades internas del sistema (e.g. Patel y Pavitt, Metcalfe y Edquist).
+
+Así, podemos indicar que, mientras los primeros entienden el sistema como aquel conjunto de actores (públicos y/o privados) y las relaciones existentes entre ellos, los segundos amplían los elementos constituyentes de dicho sistema, poniendo un mayor énfasis sobre el aspecto institucional y el papel que las políticas públicas pueden desempeñar en dicho sistema. Es decir, existen dos visiones: una centrada en los actores y una segunda centrada en el papel que las instituciones desempeñan dentro de dicho sistema. En este sentido, es necesario introducir lo que se entiende como institución dentro de este marco general. Las “instituciones” comprenden aquellas regulaciones, hábitos culturales, tradiciones sectoriales y rutinas organizacionales que caracterizan el comportamiento de entornos regionales, nacionales o incluso globales. Este comportamiento (económico) está guiado por dichas reglas, lo que a menudo conlleva que al hablar de instituciones, se las denomine como las “reglas del juego”. De este modo, una de las (múltiples) razones que explica la distribución desigual de las actividades económicas a través de los espacios geográficos, es precisamente las diferencias institucionales existentes en ellos (Gertler, 2010).
+
+En términos generales, un sistema debe tener, al menos, dos tipos de constituyentes (los componentes y las relaciones entre ellos), una finalidad (debe conseguir o realizar algo) y debe ser posible discriminar entre el sistema y el resto del mundo (identificar sus fronteras o límites). Respecto a las relaciones, en los Sistemas de innovación hay tres tipos fundamentales: competencia (entre rivales), transacciones (compra-venta de conocimientos) y cooperación.
+
+ 
+
+Llegados a este punto, podríamos preguntarnos ¿y cuáles son las fortalezas de esta aproximación de los sistemas de innovación? Pues la respuesta nos la da uno de sus impulsores (Edquist,2006), resumiéndolas en las siguientes:
+
+La aproximación a los Sistemas de Innovación sitúa la innovación y el proceso de aprendizaje en el centro del foco de análisis, lo que diferencia esta aproximación de otras en las que el cambio tecnológico es algo exógeno.
+Adopta una perspectiva holística e interdisciplinar: en primer lugar, porque trata de abarcar una amplia selección (o todos) los determinantes importantes de la innovación y permite incluir factores organizacionales, sociales, económicos y políticos; en segundo lugar, porque ha absorbido perspectivas de diferentes disciplinas (historia económica, economía, sociología, …).
+Emplea perspectivas históricas y evolutivas, que hacen que no pueda hablarse de un SI “óptimo” o ideal. Se pueden comparar (en el tiempo o en el espacio) sistemas de innovación “reales”, pero no los reales con unos “ideales”; al tratarse de una visión compleja de la innovación, es mucho más rica y realista que las aproximaciones alternativas.
+Hace énfasis en la interdependencia y en la no linealidad del proceso de innovación. Es decir, estos procesos no sólo son influidos por los elementos del sistema, sino también por las relaciones entre ellos, característica que es una de las más importantes de esta aproximación.
+Abarca, tanto la innovación de producto como la de proceso, así como las de tipo organizativo, comercial, etc.; es, por ello, un concepto más comprehensivo que otros, que sitúan el foco exclusivamente en la dimensión tecnológica. Pone énfasis en el papel de las instituciones y de las reglas y normas sociales, que son consideradas entre los determinantes de la innovación.
+
+Edquist, además también identifica las debilidades de esta aproximación, en un ejercicio de autocrítica constructiva:
+
+Se trata de una aproximación en la que aún hay conceptos difusos, como por ejemplo el término “instituciones” (“institutions” en inglés), que para algunos autores sólo se refiere a las entidades y para otros incluyen también las leyes, reglas, rutinas, etc.
+Respecto a la delimitación de las fronteras del sistema (qué forma parte del sistema nacional, regional, local,... y qué no); algunos autores (Lundvall, op. cit.) opinan que debe hacerse una definición abierta y flexible.
+Esta aproximación no es, en sí misma, una teoría formal, puesto que no proporciona propuestas específicas relativas a las relaciones causales entre las variables. Debido a la ausencia de regularidades bien establecidas empíricamente, puede decirse que es más una aproximación o marco conceptual que una teoría, pero los expertos tampoco se ponen de acuerdo al respecto.
+
+A pesar de todo, el concepto de SI continúa siendo objeto de estudio por parte de los investigadores y de uso en el ámbito de las políticas públicas (Archibugi et al., 2001; Cooke, 2001); son variados también los aspectos analizados: sus elementos (Edquist, 1997, op. cit.), las relaciones entre ellos Blanchard y col., 1990; Meyer, 2002); sus atributos, es decir, las propiedades de los elementos/sujetos que lo integran y de sus relaciones, tales como la competencia, la capacidad organizacional, la habilidad funcional, la capacidad de aprendizaje (Antonelli y Quéré, 2002) y otras propiedades de importancia en la dinámica de los sistemas, tales como, por ejemplo, la robustez, la flexibilidad o la adaptabilidad.
+
+Las aproximaciones son diversas: análisis input/oputput, bloques de desarrollo, sistemas nacionales (Freeman, Lundvall, Metcalfe, Nelson, op. cit.), sistemas regionales, sistemas locales (Breschi y Lissoni, 2000), sistemas tecnológicos (Carlsson et al, 1997), sistemas sectoriales (Malerba, 2002), etc., y también los aspectos metodológicos relativos al nivel de análisis, las fronteras y la medida de las características de los sistemas (Carlsson et al., 2002, op.cit.; Godin, 2002). Finalmente, muchos autores aplican el concepto para estudiar países, regiones y zonas concretas, tanto de forma singular como para establecer comparaciones (Freeman, 2002) (Fernández de Lucio et al, 2001, 2003).
+
+En este sentido, el fenómeno de la globalización también está teniendo una influencia directa en la forma en la que se entiende la innovación, y por ende, en el modo en el que los sistemas de innovación deben ser abordados. Tanto las empresas como las universidades, los OPI, y en definitiva la mayor parte de los actores que constituyen un SNI, colaboran de un modo creciente con actores localizados en otros SI. Durante los años 1990s se empezó a observar un creciente proceso de deslocalización de las actividades productivas de los países desarrollados, a otros países menos desarrollados, principalmente por una cuestión de ahorro de costes. Sin embargo, algunas de dichas economías menos desarrolladas, no sólo han alcanzado el nivel de competencias de los países más desarrollados sino que, en múltiples casos y sectores, se han convertido en los principales productores de conocimiento. Ello ha conllevado a que hoy en día ya no se pueda exclusivamente hablar de una globalización Norte-Sur y/o Norte-Norte, sino también (y de modo creciente) de movimientos Sur-Sur y Sur-Norte. Sin embargo, no podemos pensar que estos movimientos Norte-Sur, Norte-Norte, Sur-Sur y Sur-Norte, se limitan exclusivamente a las actividades manufactureras o de producción. Las actividades con un mayor aporte de valor añadido, como el diseño, la I+D o el marketing, también están siendo deslocalizadas de manera creciente. Por lo tanto, ya no es correcto pensar que se están produciendo movimientos globales, exclusivamente para ahorrar en costes, sino también por la creciente necesidad de captar talento. De este modo, es cada vez más común hablar de sistemas de innovación transnacionales o continentales (Freeman, 2002).
+
+Antes de terminar esta segunda unidad de la asignatura, no queremos que perdáis la oportunidad de poder entender de la mano de uno de los creadores del concepto del Sistema de Innovación, el profesor Bengt-Åke Lundvall, cual es su percepción más actual sobre el mismo, sobre las luces y las sombras del concepto y sobre el futuro que puede ofrecer el trabajo que se sigue haciendo empleándolo como base de la investigación en Cambio Tecnológico.
+
+En el siguiente Vídeo el propio Lundvall hace unas interesantes reflexiones sobre por qué y cómo estudiar los sistemas de innovación
+
+ 
+
+ 
+
+Enlaces recomendados
+
+En las páginas web que se recogen a continuación se publican periódicamente nuevos documentos relacionados con el tema:
+
+Danish Research Unit for Industrial Dynamics: http://www.druid.dk
+
+Sistema Integral de Seguimiento y Evaluación. Observatorio permanente del sistema español ciencia, tecnología y sociedad (FECYT):
+Sistema Integral de Seguimiento y Evaluación de la FECYT
+
+
+La Fundación española de la Ciencia y la Tecnología (FECYT) pertenece al Ministerio de Ciencia e Innovación y, entre sus actividades, participa en la elaboración de la Estrategia Española de Ciencia, Tecnología e Innovación (2021-2027) (https://www.ciencia.gob.es/Estrategias-y-Planes/Estrategias/Estrategia-Espanola-de-Ciencia-Tecnologia-e-Innovacion-2021-2027.html). También os facilitamos el Plan de Actuación FECYT, documento en el que se detallan las actividades en las que interviene el organismo (https://www.fecyt.es/sites/default/files/2025-05/Plan_Actuacion_FECYT_2025.pdf).
