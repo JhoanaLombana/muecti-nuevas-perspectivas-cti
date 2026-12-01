@@ -22,6 +22,7 @@ const { chromium } = require('playwright');
       const audio = document.getElementById('mainAudio');
       return audio.dataset.unidadLectura === String(number) && audio.readyState >= 1 && Number.isFinite(audio.duration);
     }, record.number, { timeout: 120000 });
+    console.log('Checking reading ' + record.number);
     const result = await page.evaluate(async () => {
       const audio = document.getElementById('mainAudio');
       const u = DATA.unidades[unidadActualIdx];
@@ -34,11 +35,19 @@ const { chromium } = require('playwright');
       for (const ratio of [0.05, 0.5, 0.9]) {
         const p = u.parrafos[Math.floor((u.parrafos.length - 1) * ratio)];
         irAParrafo(p.indice, false);
-        await new Promise(resolve => setTimeout(resolve, 300));
-        if (Math.abs(audio.currentTime - obtenerTiempoEfectivoParrafo(u, p.indice)) > 1) throw new Error('Seek mismatch');
+        const expected = obtenerTiempoEfectivoParrafo(u, p.indice);
+        const deadline = Date.now() + 12000;
+        while ((audio.seeking || Math.abs(audio.currentTime - expected) > 1) && Date.now() < deadline) {
+          await new Promise(resolve => setTimeout(resolve, 100));
+        }
+        if (audio.seeking || Math.abs(audio.currentTime - expected) > 1) {
+          throw new Error(`Reading ${u.numero}, paragraph ${p.indice}: seek at ${audio.currentTime}, expected ${expected}, duration ${audio.duration}`);
+        }
       }
+      const beforePlayback = audio.currentTime;
       await audio.play();
       await new Promise(resolve => setTimeout(resolve, 500));
+      if (audio.currentTime <= beforePlayback) throw new Error('Playback did not advance for reading ' + u.numero);
       audio.pause();
       guardarProgresoLectura(true);
       return { number: u.numero, duration: audio.duration, paragraphs: u.parrafos.length, saved: progresoLectura.posiciones[u.numero] };

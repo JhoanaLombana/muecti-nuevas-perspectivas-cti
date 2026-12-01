@@ -32,11 +32,12 @@ jobs:
           node-version: '22'
       - name: Install browser verification
         run: |
-          npm install --no-save playwright
+          npm install --no-save playwright http-server
           npx playwright install --with-deps chromium
       - name: Verify playback and existing modules
         run: |
-          python -m http.server 8765 > /tmp/muecti-http.log 2>&1 &
+          npx --no-install http-server . -a 127.0.0.1 -p 8765 -c-1 > /tmp/muecti-http.log 2>&1 &
+          curl --retry 15 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8765/ -o /dev/null
           node verify_modulo4.cjs
       - uses: actions/upload-artifact@v4
         if: always()

@@ -73,9 +73,20 @@ def extract(name, skip, columns):
         if columns:
             # OCR respects the reading order of the two-column journal articles.
             image_path = ROOT / (name + '-ocr.png')
-            page.get_pixmap(matrix=fitz.Matrix(2.5, 2.5)).save(image_path)
-            result = subprocess.run(['tesseract', str(image_path), 'stdout', '-l', 'spa', '--psm', '3'], capture_output=True, text=True, check=True)
-            blocks = result.stdout.split('\n\n')
+            clips = [page.rect]
+            if name == 'cerezo' and number:
+                # The journal puts its vertical running title on alternating margins.
+                left, right = (78, 589) if number % 2 else (9, 522)
+                clips = [fitz.Rect(left, 92, right, 730)]
+                if number == 4:
+                    # On this page both short columns sit above two full-width figures.
+                    clips = [fitz.Rect(10, 100, 255, 164), fitz.Rect(258, 100, 517, 164),
+                             fitz.Rect(10, 170, 517, 725)]
+            blocks = []
+            for clip in clips:
+                page.get_pixmap(matrix=fitz.Matrix(2.5, 2.5), clip=clip).save(image_path)
+                result = subprocess.run(['tesseract', str(image_path), 'stdout', '-l', 'spa', '--psm', '3'], capture_output=True, text=True, check=True)
+                blocks.extend(result.stdout.split('\n\n'))
             image_path.unlink()
         else:
             blocks = [b[4] for b in page.get_text('blocks', sort=True) if b[6] == 0]
@@ -124,17 +135,24 @@ async def main():
         existing = json.loads(manifest.read_text(encoding='utf-8'))
         readings = existing['readings'] if existing.get('audioVersion') == 2 else []
     for index, (name, unit, title, skip, columns) in enumerate(READINGS):
-        if any(r['id'] == name for r in readings) and (ROOT / (name + '.mp3')).exists():
+        if any(r['id'] == name and (name != 'cerezo' or r.get('textVersion') == 3) for r in readings) and (ROOT / (name + '.mp3')).exists():
             continue
         pages, segments = extract(name, skip, columns)
         (ROOT / (name + '.txt')).write_text('\n\n'.join(s['text'] for s in segments), encoding='utf-8')
         print(f'{name}: {pages} pages, {len(segments)} segments, {sum(len(s["text"]) for s in segments)} characters', flush=True)
         parts = ROOT / ('parts-' + name)
         parts.mkdir(exist_ok=True)
+        semaphore = asyncio.Semaphore(4)
+
+        async def generate_part(position, segment):
+            async with semaphore:
+                return await synthesize_segment(segment['text'], parts / f'{position:04d}.mp3')
+
+        all_marks = await asyncio.gather(*(generate_part(i, segment) for i, segment in enumerate(segments)))
         elapsed = 0
         for position, segment in enumerate(segments):
             target = parts / f'{position:04d}.mp3'
-            marks = await synthesize_segment(segment['text'], target)
+            marks = all_marks[position]
             duration = MP3(str(target)).info.length
             segment.update(start=round(elapsed, 6), end=round(elapsed + duration, 6))
             words = segment['text'].split()
@@ -146,7 +164,9 @@ async def main():
         output = ROOT / (name + '.mp3')
         subprocess.run([FFMPEG, '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(listing), '-c', 'copy', str(output)], check=True)
         subprocess.run([FFMPEG, '-v', 'error', '-xerror', '-i', str(output), '-f', 'null', '-'], check=True)
-        readings.append({'id': name, 'numero': index + 12, 'unit': unit, 'title': title, 'pages': pages, 'segments': segments, 'tamano_mb': round(output.stat().st_size / 1048576, 1)})
+        readings = [r for r in readings if r['id'] != name]
+        readings.append({'textVersion': 3 if name == 'cerezo' else 2, 'id': name, 'numero': index + 12, 'unit': unit, 'title': title, 'pages': pages, 'segments': segments, 'tamano_mb': round(output.stat().st_size / 1048576, 1)})
+        readings.sort(key=lambda r: r['numero'])
         (ROOT / 'lecturas.json').write_text(json.dumps({'format': 'muecti-hcm-v1', 'audioVersion': 2, 'readings': readings}, ensure_ascii=False), encoding='utf-8')
         subprocess.run(['git', 'add', str(ROOT / (name + '.mp3')), str(ROOT / (name + '.txt')), str(ROOT / 'lecturas.json'), str(SOURCES / (name + '.pdf'))], check=True)
         subprocess.run(['git', 'commit', '-m', 'Generate and validate module 4 audio: ' + name], check=True)
