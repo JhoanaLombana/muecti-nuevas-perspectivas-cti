@@ -1181,6 +1181,7 @@
       registrarModoOffline();
       inicializarEstadoGeminiUI();
       configurarEventosAudio();
+      restablecerVelocidadNatural();
       await Promise.all([window.lecturasHerramientasListas, window.lecturasConceptualesListas]);
       const ultimaUnidad = DATA.unidades.findIndex(u => u.numero === progresoLectura.ultimaUnidad);
       const primeraLecturaActual = DATA.unidades.findIndex(u => u.modulo === 3);
@@ -1196,6 +1197,36 @@
       prepararColaCaminata();
       actualizarContadores();
     });
+
+    // Reiniciar velocidad al regresar sin modificar la posición guardada.
+    function restablecerVelocidadNatural() {
+      const selector = document.getElementById('speedSelect');
+      const audio = document.getElementById('mainAudio');
+      selector.value = '1';
+      audio.defaultPlaybackRate = 1;
+      audio.playbackRate = 1;
+    }
+    window.addEventListener('pageshow', restablecerVelocidadNatural);
+
+    // Tramos bibliográficos verificados en modulo4/lecturas.json.
+    // Conservamos los MP3 y sus tiempos para no desplazar marcadores ni guion.
+    const bibliografiaM4 = {
+      12: [1018.176, null],
+      14: [1575.816, 1673.16],
+      15: [2366.88, null],
+      16: [1941.6, null]
+    };
+    function omitirBibliografiaFinal(audio, u) {
+      const tramo = u && u.modulo === 4 && bibliografiaM4[u.numero];
+      if (!tramo || !Number.isFinite(audio.duration) || audio.dataset.unidadLectura !== String(u.numero)) return false;
+      const escala = audio.duration / (u.duracion_estimada_s || audio.duration);
+      const inicio = tramo[0] * escala;
+      const fin = tramo[1] === null ? audio.duration : tramo[1] * escala;
+      if (audio.currentTime < inicio || audio.currentTime >= fin) return false;
+      if (tramo[1] === null) audio.pause();
+      audio.currentTime = fin;
+      return true;
+    }
 
     // La posición de cada unidad se conserva solo en este navegador.
     function cargarProgresoLectura() {
@@ -1311,6 +1342,7 @@
       const audio = document.getElementById('mainAudio');
       const srcDeseado = encodeURI(u.archivo_mp3);
       if (audio.dataset.fuenteLectura !== srcDeseado) {
+        restablecerVelocidadNatural();
         // Guardar antes de cargar otra unidad; al volver, esperar a Reproducir.
         audio.pause();
         caminataReproduciendoMp3 = false;
@@ -1570,6 +1602,7 @@
       });
 
       audio.addEventListener('play', () => {
+        if (omitirBibliografiaFinal(audio, DATA.unidades[unidadActualIdx]) && audio.paused) return;
         detenerVozSintetica();
         audioPausadoPorProfesor = false;
         actualizarBotonContinuarAudio();
@@ -1597,7 +1630,10 @@
       window.addEventListener('pagehide', () => guardarProgresoLectura(true));
       document.addEventListener('visibilitychange', () => {
         if (document.visibilityState === 'hidden') guardarProgresoLectura(true);
-        else restaurarPosicionLectura();
+        else {
+          restablecerVelocidadNatural();
+          restaurarPosicionLectura();
+        }
       });
 
       // Controles desde pantalla bloqueada del teléfono móvil y audífonos Bluetooth (Media Session API)
@@ -1621,9 +1657,10 @@
       }
 
       audio.addEventListener('timeupdate', () => {
-        guardarProgresoLectura();
         const u = DATA.unidades[unidadActualIdx];
         if (!u) return;
+        if (!audio.paused && omitirBibliografiaFinal(audio, u)) return;
+        guardarProgresoLectura();
         const dur = audio.duration || u.duracion_estimada_s || 1;
         const actual = audio.currentTime;
         document.getElementById('lblTiempoActual').textContent = formatearSegundos(actual);
