@@ -508,6 +508,8 @@
     }
     @media (prefers-reduced-motion:reduce) {.innovation-neon-title {animation:none;}}
     @media (max-width:650px) {.innovation-neon-banner {margin:12px 10px 0;padding:18px 12px;}}
+    .player-bar.actividad-conversatorio > :not(.unit-selector-bar),
+    #studyGrid[hidden] { display: none; }
   </style>
 </head>
 <body>
@@ -653,7 +655,7 @@
       </details>
 
       <section id="panelConversatorioElvira" class="panel-box" aria-labelledby="tituloConversatorioElvira" hidden style="margin-bottom: 14px;">
-        <h2 id="tituloConversatorioElvira" class="panel-title">Conversatorio · guía ampliada con Elvira</h2>
+        <h2 id="tituloConversatorioElvira" class="panel-title">Conversatorio del Módulo 4 · Guía ampliada con Elvira</h2>
         <p style="margin-bottom: 8px;">Audio de repaso de las preguntas, respuestas y ejemplos · 24 min</p>
         <audio id="audioConversatorioElvira" controls preload="none" aria-labelledby="tituloConversatorioElvira" style="display: block; width: 100%; max-width: 32rem; margin-bottom: 8px;">
           <source src="./Conversatorio_MECTI_guia_ampliada.mp3" type="audio/mpeg">
@@ -1310,7 +1312,9 @@
           ${modulos.map(([numero, titulo]) => `<option value="${numero}" ${numero === moduloActual ? 'selected' : ''}>${titulo}</option>`).join('')}
         </select>
         <label for="selUnidad">${moduloActual >= 3 ? 'Lectura' : 'Unidad'}</label>
-        <select id="selUnidad">${opciones.join('')}</select>`;
+        <select id="selUnidad">${opciones.join('')}
+          ${moduloActual === 4 ? '<optgroup label="Actividad del módulo"><option value="conversatorio">Conversatorio · Guía ampliada</option></optgroup>' : ''}
+        </select>`;
       bar.querySelector('#selModulo').addEventListener('change', event => {
         const modulo = Number(event.target.value);
         const primera = lecturas.find(lectura => lectura.modulo === modulo);
@@ -1328,15 +1332,30 @@
         panel.scrollIntoView({ block: 'center' });
       });
       bar.querySelector('#selUnidad').addEventListener('change', event => {
+        if (event.target.value === 'conversatorio') {
+          abrirActividadConversatorio();
+          return;
+        }
         seleccionarUnidad(Number(event.target.value));
         bar.querySelector('#selUnidad').focus();
       });
     }
 
-    function mostrarAudioConversatorio(unidad) {
+    function abrirActividadConversatorio() {
+      cambiarTab('reproductor', document.getElementById('tabBtn_reproductor'));
+      document.getElementById('mainAudio').pause();
+      document.getElementById('studyGrid').hidden = true;
+      document.querySelector('.player-bar').classList.add('actividad-conversatorio');
       const panel = document.getElementById('panelConversatorioElvira');
-      panel.hidden = unidad.modulo !== 4 && (Boolean(unidad.modulo_privado) || ![4, 12].includes(unidad.numero));
-      if (panel.hidden) document.getElementById('audioConversatorioElvira').pause();
+      panel.hidden = false;
+      panel.scrollIntoView({ block: 'nearest' });
+    }
+
+    function cerrarActividadConversatorio() {
+      document.getElementById('audioConversatorioElvira').pause();
+      document.getElementById('panelConversatorioElvira').hidden = true;
+      document.getElementById('studyGrid').hidden = false;
+      document.querySelector('.player-bar').classList.remove('actividad-conversatorio');
     }
 
     function seleccionarUnidad(idx, saltarASegundo = null) {
@@ -1345,7 +1364,7 @@
       guardarProgresoLectura(true);
       unidadActualIdx = idx;
 
-      mostrarAudioConversatorio(u);
+      cerrarActividadConversatorio();
       renderBarraUnidades();
       document.getElementById('badgeParrafos').textContent = u.parrafos.length;
       document.getElementById('lblUnidadActual').textContent = u.modulo === 4 ? 'Herramientas conceptuales · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo === 3 ? 'Herramientas CTI · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo_privado
