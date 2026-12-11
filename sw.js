@@ -1,4 +1,4 @@
-const CORE_CACHE = 'muecti-core-v21';
+const CORE_CACHE = 'muecti-core-v22';
 const UNIT_CACHE = 'muecti-unidades-v1';
 
 self.addEventListener('install', event => {
