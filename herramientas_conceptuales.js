@@ -10,8 +10,10 @@
     ['política', '¿Qué debe examinarse al analizar una política científica?', 'Sus objetivos, actores, instrumentos y criterios de evaluación, junto con el contexto en que se aplica.', 'Solamente el número de investigadores.', 'Únicamente el presupuesto, con independencia de los objetivos.']
   ];
 
-  function prepare(record, index) {
-    if (record.numero !== index + 12 || !record.id.match(/^[a-z-]+$/) ||
+  const activityBase = './Conversatorio_MECTI_sincronizado';
+
+  function prepareUnit(record, expectedNumber, isActivity = false) {
+    if (record.numero !== expectedNumber || typeof record.id !== 'string' || !record.id.match(/^[a-z-]+$/) ||
         !Number.isInteger(record.pages) || record.pages < 1 ||
         !Array.isArray(record.segments) || !record.segments.length) throw new Error('Lectura del módulo 4 incompleta');
     let end = 0;
@@ -29,6 +31,25 @@
         inicio_s: segment.start, fin_s: segment.end, marcas_palabras_ms: marks,
         precision_tiempo: 'generado_por_segmento', nota_precision: 'Inicio medido en el audio generado para este fragmento.' };
     });
+    return { numero: record.numero, modulo: 4, actividad: isActivity,
+      etiqueta: isActivity ? 'Actividad del módulo' : 'Unidad ' + record.unit,
+      titulo_corto: record.title, nombre_base: 'M04-U0' + record.unit + '-' + record.id,
+      asignatura: 'Herramientas conceptuales y metodológicas', modulo_privado: false,
+      archivo_mp3: isActivity ? activityBase + '.mp3' : './modulo4/' + record.id + '.mp3',
+      archivo_pdf: isActivity ? activityBase + '.pdf' : './modulo4/fuentes/' + record.id + '.pdf',
+      archivo_guion: isActivity ? activityBase + '.txt' : './modulo4/' + record.id + '.txt',
+      duracion_estimada_s: end,
+      total_paginas_pdf: record.pages, total_palabras: parrafos.reduce((total, p) => total + palabrasLectura(p.texto).length, 0),
+      tamano_mb: record.tamano_mb, puntos_verificados_audio: [], parrafos,
+      secciones: parrafos.filter((p, i) => i === 0 || p.pagina_inicio !== parrafos[i - 1].pagina_inicio)
+        .map(p => ({ titulo: p.seccion, pagina: p.pagina_inicio, parrafo_idx: p.indice,
+          tiempo_fmt: formatearSegundos(p.inicio_s), precision_tiempo: p.precision_tiempo }))
+    };
+  }
+
+  function prepare(record, index) {
+    const unidad = prepareUnit(record, index + 12);
+    const { parrafos } = unidad;
     const [anchor, pregunta, respuesta, ...distractores] = questions[index];
     const p = parrafos.find(p => p.texto.toLowerCase().includes(anchor)) || parrafos[0];
     const id = 'hcm_' + record.numero + '_repaso';
@@ -38,18 +59,7 @@
     const cap = { id: id + '_cap', unidadNum: record.numero, titulo: pregunta, pregunta_caminata: pregunta,
       descripcion: p.texto, pagina: p.pagina_inicio, seccion: p.seccion, parrafoIdx: p.indice,
       inicio_s: p.inicio_s, fin_s: p.fin_s, precision_tiempo: p.precision_tiempo, origen: 'Repaso de Herramientas conceptuales y metodológicas' };
-    const unidad = { numero: record.numero, modulo: 4, etiqueta: 'Unidad ' + record.unit,
-      titulo_corto: record.title, nombre_base: 'M04-U0' + record.unit + '-' + record.id,
-      asignatura: 'Herramientas conceptuales y metodológicas', modulo_privado: false,
-      archivo_mp3: './modulo4/' + record.id + '.mp3', archivo_pdf: './modulo4/fuentes/' + record.id + '.pdf',
-      archivo_guion: './modulo4/' + record.id + '.txt', duracion_estimada_s: end,
-      total_paginas_pdf: record.pages, total_palabras: parrafos.reduce((total, p) => total + palabrasLectura(p.texto).length, 0),
-      tamano_mb: record.tamano_mb, puntos_verificados_audio: [], parrafos,
-      secciones: parrafos.filter((p, i) => i === 0 || p.pagina_inicio !== parrafos[i - 1].pagina_inicio)
-        .map(p => ({ titulo: p.seccion, pagina: p.pagina_inicio, parrafo_idx: p.indice,
-          tiempo_fmt: formatearSegundos(p.inicio_s), precision_tiempo: p.precision_tiempo })),
-      evaluacion: { orales: [oral], test: [{ pregunta, opciones: [respuesta, ...distractores], correcta: 0, pagina: p.pagina_inicio, explicacion: respuesta }] }
-    };
+    unidad.evaluacion = { orales: [oral], test: [{ pregunta, opciones: [respuesta, ...distractores], correcta: 0, pagina: p.pagina_inicio, explicacion: respuesta }] };
     return { unidad, cap, oral, concepto: { id, unidad: record.numero, titulo: pregunta, paginas: p.seccion,
       pagina_principal: p.pagina_inicio, terminos_clave: pistas, sintesis_elaborada: respuesta } };
   }
@@ -68,7 +78,19 @@
         DATA.base_conocimiento_profesor.push(concepto);
         registrarEnCalendarioRepasos({ ...cap, descripcion: oral.respuesta_modelo });
       }
-      status.hidden = true;
+      try {
+        const activityResponse = await fetch(activityBase + '.json');
+        if (!activityResponse.ok) throw new Error('No se pudo obtener el conversatorio');
+        const activity = await activityResponse.json();
+        if (activity.format !== 'muecti-hcm-actividad-v1' || activity.id !== 'conversatorio') {
+          throw new Error('Datos del conversatorio inválidos');
+        }
+        DATA.unidades.push(prepareUnit(activity, 20, true));
+        status.hidden = true;
+      } catch (error) {
+        console.error('Conversatorio del Módulo 4', error);
+        status.textContent = 'No se pudo cargar el conversatorio. Recarga la página para volver a intentarlo.';
+      }
     } catch (error) {
       console.error('Módulo 4', error);
       status.textContent = 'No se pudieron cargar las lecturas del Módulo 4. Recarga la página para volver a intentarlo.';

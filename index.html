@@ -508,8 +508,6 @@
     }
     @media (prefers-reduced-motion:reduce) {.innovation-neon-title {animation:none;}}
     @media (max-width:650px) {.innovation-neon-banner {margin:12px 10px 0;padding:18px 12px;}}
-    .player-bar.actividad-conversatorio > :not(.unit-selector-bar),
-    #studyGrid[hidden] { display: none; }
   </style>
 </head>
 <body>
@@ -653,15 +651,6 @@
         </div>
         <button class="mini-btn" onclick="restablecerCorreccionesUnidad()" title="Borrar calibraciones manuales de esta unidad">↺ Restablecer tiempos de unidad</button>
       </details>
-
-      <section id="panelConversatorioElvira" class="panel-box" aria-labelledby="tituloConversatorioElvira" hidden style="margin-bottom: 14px;">
-        <h2 id="tituloConversatorioElvira" class="panel-title">Conversatorio del Módulo 4 · Guía ampliada con Elvira</h2>
-        <p style="margin-bottom: 8px;">Audio de repaso de las preguntas, respuestas y ejemplos · 24 min</p>
-        <audio id="audioConversatorioElvira" controls preload="none" aria-labelledby="tituloConversatorioElvira" style="display: block; width: 100%; max-width: 32rem; margin-bottom: 8px;">
-          <source src="./Conversatorio_MECTI_guia_ampliada.mp3" type="audio/mpeg">
-        </audio>
-        <a class="btn" href="./Conversatorio_MECTI_guia_ampliada.mp3" download>⬇ Descargar MP3 de Elvira</a>
-      </section>
 
       <div class="study-grid" id="studyGrid">
         <!-- Columna izquierda: Índice de apartados con página del PDF -->
@@ -1302,18 +1291,21 @@
       const moduloDe = u => u.modulo || (u.modulo_privado ? 1 : 2);
       const lecturas = DATA.unidades.map((u, idx) => ({ u, idx, modulo: moduloDe(u) }));
       const moduloActual = moduloDe(DATA.unidades[unidadActualIdx]);
-      const opciones = lecturas.filter(lectura => lectura.modulo === moduloActual).map(({ u, idx }) => {
+      const lecturasDelModulo = lecturas.filter(lectura => lectura.modulo === moduloActual);
+      const opciones = lecturasDelModulo.filter(({ u }) => !u.actividad).map(({ u, idx }) => {
         const titulo = u.etiqueta ? u.etiqueta + ' · ' + u.titulo_corto
           : u.modulo_privado ? u.titulo_corto : u.numero + '. ' + u.titulo_corto;
         return `<option value="${idx}" ${idx === unidadActualIdx ? 'selected' : ''}>${escaparHTML(titulo)}</option>`;
       });
+      const actividades = lecturasDelModulo.filter(({ u }) => u.actividad).map(({ u, idx }) =>
+        `<option value="${idx}" ${idx === unidadActualIdx ? 'selected' : ''}>${escaparHTML(u.titulo_corto)}</option>`);
       bar.innerHTML = `<label for="selModulo">Módulo</label>
         <select id="selModulo">
           ${modulos.map(([numero, titulo]) => `<option value="${numero}" ${numero === moduloActual ? 'selected' : ''}>${titulo}</option>`).join('')}
         </select>
         <label for="selUnidad">${moduloActual >= 3 ? 'Lectura' : 'Unidad'}</label>
         <select id="selUnidad">${opciones.join('')}
-          ${moduloActual === 4 ? '<optgroup label="Actividad del módulo"><option value="conversatorio">Conversatorio · Guía ampliada</option></optgroup>' : ''}
+          ${actividades.length ? `<optgroup label="Actividad del módulo">${actividades.join('')}</optgroup>` : ''}
         </select>`;
       bar.querySelector('#selModulo').addEventListener('change', event => {
         const modulo = Number(event.target.value);
@@ -1332,30 +1324,11 @@
         panel.scrollIntoView({ block: 'center' });
       });
       bar.querySelector('#selUnidad').addEventListener('change', event => {
-        if (event.target.value === 'conversatorio') {
-          abrirActividadConversatorio();
-          return;
-        }
-        seleccionarUnidad(Number(event.target.value));
+        const idx = Number(event.target.value);
+        if (DATA.unidades[idx]?.actividad) cambiarTab('reproductor', document.getElementById('tabBtn_reproductor'));
+        seleccionarUnidad(idx);
         bar.querySelector('#selUnidad').focus();
       });
-    }
-
-    function abrirActividadConversatorio() {
-      cambiarTab('reproductor', document.getElementById('tabBtn_reproductor'));
-      document.getElementById('mainAudio').pause();
-      document.getElementById('studyGrid').hidden = true;
-      document.querySelector('.player-bar').classList.add('actividad-conversatorio');
-      const panel = document.getElementById('panelConversatorioElvira');
-      panel.hidden = false;
-      panel.scrollIntoView({ block: 'nearest' });
-    }
-
-    function cerrarActividadConversatorio() {
-      document.getElementById('audioConversatorioElvira').pause();
-      document.getElementById('panelConversatorioElvira').hidden = true;
-      document.getElementById('studyGrid').hidden = false;
-      document.querySelector('.player-bar').classList.remove('actividad-conversatorio');
     }
 
     function seleccionarUnidad(idx, saltarASegundo = null) {
@@ -1364,10 +1337,9 @@
       guardarProgresoLectura(true);
       unidadActualIdx = idx;
 
-      cerrarActividadConversatorio();
       renderBarraUnidades();
       document.getElementById('badgeParrafos').textContent = u.parrafos.length;
-      document.getElementById('lblUnidadActual').textContent = u.modulo === 4 ? 'Herramientas conceptuales · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo === 3 ? 'Herramientas CTI · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo_privado
+      document.getElementById('lblUnidadActual').textContent = u.actividad ? 'Módulo 4 · ' + u.titulo_corto : u.modulo === 4 ? 'Herramientas conceptuales · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo === 3 ? 'Herramientas CTI · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo_privado
         ? 'Historia CTI · Módulo 1: ' + u.titulo_corto : `Unidad ${u.numero}: ${u.titulo_corto}`;
       const descarga = document.getElementById('lnkDescargarMp3');
       descarga.href = encodeURI(u.archivo_mp3);
@@ -1614,9 +1586,6 @@
 
     function configurarEventosAudio() {
       const audio = document.getElementById('mainAudio');
-      const audioConversatorio = document.getElementById('audioConversatorioElvira');
-      audioConversatorio.addEventListener('play', () => audio.pause());
-      audio.addEventListener('play', () => audioConversatorio.pause());
 
       audio.addEventListener('error', () => {
         const u = DATA.unidades[unidadActualIdx];
