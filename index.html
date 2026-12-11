@@ -1334,7 +1334,7 @@ header {background:repeating-linear-gradient(0deg,transparent 0 5px,#ff41c608 5p
       renderBarraUnidades();
       document.getElementById('badgeParrafos').textContent = u.parrafos.length;
       document.getElementById('lblUnidadActual').textContent = u.modulo === 3 ? 'Herramientas CTI · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo_privado
-        ? 'Historia CTI · Módulo 1: ' + u.titulo_corto : `Unidad ${u.numero}: ${u.titulo_corto}`;
+        ? 'Historia CTI · Módulo 1: ' + u.titulo_corto : (u.etiqueta ? u.etiqueta + ': ' + u.titulo_corto : `Unidad ${u.numero}: ${u.titulo_corto}`);
       const descarga = document.getElementById('lnkDescargarMp3');
       descarga.href = encodeURI(u.archivo_mp3);
       descarga.textContent = u.modulo_privado && u.modulo !== 3 ? '⬇ WAV' : '⬇ MP3';
@@ -1689,7 +1689,7 @@ header {background:repeating-linear-gradient(0deg,transparent 0 5px,#ff41c608 5p
       try {
         navigator.mediaSession.metadata = new MediaMetadata({
           title: `U${u.numero} · Pág. ${pagEf}: ${p.seccion}`,
-          artist: `Máster MUECTI · Unidad ${u.numero} (${u.titulo_corto})`,
+          artist: `Máster MUECTI · ${u.etiqueta || 'Unidad ' + u.numero} (${u.titulo_corto})`,
           album: `Párrafo #${p.indice} · Nuevas Perspectivas CTI`
         });
       } catch (e) {}
@@ -3700,7 +3700,7 @@ Cita siempre la página correspondiente.`;
           <div class="panel-box" style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
             <div>
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-                <span class="badge" style="font-size:0.8rem;">${u.modulo === 3 ? 'MÓDULO 3 · ' + escaparHTML(u.etiqueta) : u.modulo_privado ? 'HISTORIA CTI · MÓDULO 1' : 'UNIDAD ' + u.numero}</span>
+                <span class="badge" style="font-size:0.8rem;">${u.modulo === 3 ? 'MÓDULO 3 · ' + escaparHTML(u.etiqueta) : u.modulo_privado ? 'HISTORIA CTI · MÓDULO 1' : u.etiqueta ? escaparHTML(u.etiqueta).toUpperCase() : 'UNIDAD ' + u.numero}</span>
                 <span style="font-size:0.78rem; color:var(--text-muted);">⏱️ ${mins} min · 📦 ${u.tamano_mb} MB · 🎧 ${Array.isArray(u.puntos_verificados_audio) ? u.puntos_verificados_audio.length : (Number(u.puntos_verificados_audio) || 3)} puntos verificados en audio</span>
               </div>
               <h3 style="font-size:1rem; margin-bottom:6px; color:var(--primary);">${escaparHTML(u.titulo_corto)}</h3>
