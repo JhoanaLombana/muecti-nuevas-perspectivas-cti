@@ -1,4 +1,4 @@
-const CORE_CACHE = 'muecti-core-modulo4-20261204';
+const CORE_CACHE = 'muecti-core-modulo4-elvira-20261211';
 const UNIT_CACHE = 'muecti-unidades-v1';
 
 self.addEventListener('install', event => {

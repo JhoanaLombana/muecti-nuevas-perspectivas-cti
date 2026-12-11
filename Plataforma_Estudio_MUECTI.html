@@ -602,6 +602,15 @@
         <button class="mini-btn" onclick="restablecerCorreccionesUnidad()" title="Borrar calibraciones manuales de esta unidad">↺ Restablecer tiempos de unidad</button>
       </details>
 
+      <section id="panelConversatorioElvira" class="panel-box" aria-labelledby="tituloConversatorioElvira" hidden style="margin-bottom: 14px;">
+        <h2 id="tituloConversatorioElvira" class="panel-title">Conversatorio · guía ampliada con Elvira</h2>
+        <p style="margin-bottom: 8px;">Audio de repaso de las preguntas, respuestas y ejemplos · 24 min</p>
+        <audio id="audioConversatorioElvira" controls preload="none" aria-labelledby="tituloConversatorioElvira" style="display: block; width: 100%; max-width: 32rem; margin-bottom: 8px;">
+          <source src="./Conversatorio_MECTI_guia_ampliada.mp3" type="audio/mpeg">
+        </audio>
+        <a class="btn" href="./Conversatorio_MECTI_guia_ampliada.mp3" download>⬇ Descargar MP3 de Elvira</a>
+      </section>
+
       <div class="study-grid" id="studyGrid">
         <!-- Columna izquierda: Índice de apartados con página del PDF -->
         <div class="panel-box index-panel">
@@ -1141,11 +1150,18 @@
       </select>`;
     }
 
+    function mostrarAudioConversatorio(unidad) {
+      const panel = document.getElementById('panelConversatorioElvira');
+      panel.hidden = Boolean(unidad.modulo_privado) || ![4, 12].includes(unidad.numero);
+      if (panel.hidden) document.getElementById('audioConversatorioElvira').pause();
+    }
+
     function seleccionarUnidad(idx, saltarASegundo = null) {
       unidadActualIdx = idx;
       const u = DATA.unidades[idx];
       if (!u) return;
 
+      mostrarAudioConversatorio(u);
       renderBarraUnidades();
       document.getElementById('badgeParrafos').textContent = u.parrafos.length;
       document.getElementById('lblUnidadActual').textContent = `Unidad ${u.numero}: ${u.titulo_corto}`;
@@ -1338,6 +1354,9 @@
 
     function configurarEventosAudio() {
       const audio = document.getElementById('mainAudio');
+      const audioConversatorio = document.getElementById('audioConversatorioElvira');
+      audioConversatorio.addEventListener('play', () => audio.pause());
+      audio.addEventListener('play', () => audioConversatorio.pause());
 
       audio.addEventListener('error', () => {
         const u = DATA.unidades[unidadActualIdx];
