@@ -1234,11 +1234,15 @@
       try {
         const datos = JSON.parse(localStorage.getItem(CLAVE_PROGRESO_LECTURA) || 'null');
         if (!datos || typeof datos !== 'object') return limpio;
-        const numeros = new Set([...DATA.unidades.map(u => u.numero), 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]);
-        if (numeros.has(datos.ultimaUnidad)) limpio.ultimaUnidad = datos.ultimaUnidad;
-        for (const numero of numeros) {
-          const seg = datos.posiciones?.[numero];
-          if (typeof seg === 'number' && Number.isFinite(seg) && seg >= 0) limpio.posiciones[numero] = seg;
+        const ult = Number(datos.ultimaUnidad);
+        if (Number.isInteger(ult) && ult >= 1) limpio.ultimaUnidad = ult;
+        if (datos.posiciones && typeof datos.posiciones === 'object') {
+          for (const [k, seg] of Object.entries(datos.posiciones)) {
+            const numero = Number(k);
+            if (Number.isInteger(numero) && numero >= 1 && typeof seg === 'number' && Number.isFinite(seg) && seg >= 0) {
+              limpio.posiciones[numero] = seg;
+            }
+          }
         }
       } catch (err) {}
       return limpio;
@@ -1248,13 +1252,15 @@
       try { localStorage.setItem(CLAVE_PROGRESO_LECTURA, JSON.stringify(progresoLectura)); } catch (err) {}
     }
 
-    function guardarProgresoLectura(forzar = false) {
+    function guardarProgresoLectura(forzar = false, permitirCero = false) {
       const audio = document.getElementById('mainAudio');
       const u = DATA.unidades[unidadActualIdx];
-      // Ignorar eventos del audio anterior o un tiempo cero durante la carga.
+      // Ignorar eventos del audio anterior o un tiempo cero espurio durante carga/suspensión móvil.
       if (!u || audio.dataset.unidadLectura !== String(u.numero) ||
           restauracionLecturaPendiente || audio.seeking || audio.readyState < 1 || !Number.isFinite(audio.currentTime)) return;
-      if (!forzar && Date.now() - ultimoGuardadoLectura < 2000) return;
+      const previo = progresoLectura.posiciones[u.numero] || 0;
+      if (!permitirCero && audio.currentTime < 0.5 && previo > 2) return;
+      if (!forzar && Date.now() - ultimoGuardadoLectura < 1500) return;
       progresoLectura.ultimaUnidad = u.numero;
       progresoLectura.posiciones[u.numero] = Math.max(0, audio.currentTime);
       escribirProgresoLectura();
@@ -1263,21 +1269,45 @@
 
     function restaurarPosicionLectura() {
       const audio = document.getElementById('mainAudio');
+      const u = DATA.unidades[unidadActualIdx];
       const pendiente = restauracionLecturaPendiente;
-      if (!pendiente || pendiente.aplicada || audio.readyState < 1 ||
-          audio.dataset.unidadLectura !== String(pendiente.unidadNum)) return;
-      const limite = Number.isFinite(audio.duration) ? Math.max(0, audio.duration - 0.1) : pendiente.segundo;
-      const segundo = Math.min(pendiente.segundo, limite);
+      if (!pendiente || !u || audio.dataset.unidadLectura !== String(pendiente.unidadNum)) return;
+      const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : (u.duracion_estimada_s || 0);
+      const limite = dur > 0 ? Math.max(0, dur - 0.5) : pendiente.segundo;
+      const segundo = Math.max(0, Math.min(pendiente.segundo, limite));
+
+      // Mostrar de inmediato la posición guardada en la barra y el párrafo aunque el audio siga cargando.
+      document.getElementById('lblTiempoActual').textContent = formatearSegundos(segundo);
+      if (dur > 0) document.getElementById('timelineSlider').value = ((segundo / dur) * 100).toFixed(2);
+      if (segundo > 0 && u.parrafos?.length) {
+        let idxP = 0;
+        for (let i = u.parrafos.length - 1; i >= 0; i--) {
+          if (segundo >= obtenerTiempoEfectivoParrafo(u, i)) { idxP = i; break; }
+        }
+        if (idxP !== parrafoActivoIdx) {
+          resaltarParrafoActivo(idxP, false);
+          actualizarIndicadorVivo(idxP);
+        }
+      }
+
+      if (audio.readyState < 1) return;
+      if (segundo <= 0.1) {
+        restauracionLecturaPendiente = null;
+        return;
+      }
+      if (Math.abs(audio.currentTime - segundo) < 0.75) {
+        restauracionLecturaPendiente = null;
+        return;
+      }
       try {
         pendiente.aplicada = true;
         audio.currentTime = segundo;
-        if (!audio.seeking && Math.abs(audio.currentTime - segundo) < 0.5) {
+        if (!audio.seeking && Math.abs(audio.currentTime - segundo) < 0.75) {
           restauracionLecturaPendiente = null;
         }
-        document.getElementById('lblTiempoActual').textContent = formatearSegundos(segundo);
-        document.getElementById('timelineSlider').value = audio.duration ? (segundo / audio.duration) * 100 : 0;
-      } catch (err) { pendiente.aplicada = false; return; }
-      guardarProgresoLectura(true);
+      } catch (err) {
+        pendiente.aplicada = false;
+      }
     }
 
     function renderBarraUnidades() {
@@ -1607,8 +1637,12 @@
         }
         restaurarPosicionLectura();
       });
+      audio.addEventListener('canplay', () => {
+        if (restauracionLecturaPendiente) restaurarPosicionLectura();
+      });
 
       audio.addEventListener('play', () => {
+        if (restauracionLecturaPendiente) restaurarPosicionLectura();
         if (omitirBibliografiaFinal(audio, DATA.unidades[unidadActualIdx]) && audio.paused) return;
         detenerVozSintetica();
         audioPausadoPorProfesor = false;
@@ -1629,16 +1663,29 @@
       audio.addEventListener('seeked', () => {
         const pendiente = restauracionLecturaPendiente;
         if (pendiente?.aplicada && audio.dataset.unidadLectura === String(pendiente.unidadNum)) {
-          if (Math.abs(audio.currentTime - pendiente.segundo) < 0.5) restauracionLecturaPendiente = null;
+          if (Math.abs(audio.currentTime - pendiente.segundo) < 0.75) restauracionLecturaPendiente = null;
         }
-        guardarProgresoLectura(true);
+        guardarProgresoLectura(true, true);
       });
-      audio.addEventListener('ended', () => guardarProgresoLectura(true));
+      audio.addEventListener('ended', () => {
+        const u = DATA.unidades[unidadActualIdx];
+        if (u) {
+          progresoLectura.posiciones[u.numero] = 0;
+          escribirProgresoLectura();
+        }
+      });
+      window.addEventListener('beforeunload', () => guardarProgresoLectura(true));
       window.addEventListener('pagehide', () => guardarProgresoLectura(true));
       document.addEventListener('visibilitychange', () => {
-        if (document.visibilityState === 'hidden') guardarProgresoLectura(true);
-        else {
+        if (document.visibilityState === 'hidden') {
+          guardarProgresoLectura(true);
+        } else {
           restablecerVelocidadNatural();
+          const u = DATA.unidades[unidadActualIdx];
+          const guardado = u ? (progresoLectura.posiciones[u.numero] || 0) : 0;
+          if (u && audio.paused && audio.currentTime < 1 && guardado > 2 && !restauracionLecturaPendiente) {
+            restauracionLecturaPendiente = { unidadNum: u.numero, segundo: guardado };
+          }
           restaurarPosicionLectura();
         }
       });
@@ -2077,18 +2124,36 @@
 
     function togglePlay() {
       const audio = document.getElementById('mainAudio');
+      const u = DATA.unidades[unidadActualIdx];
       if (audio.paused) {
         detenerVozSintetica();
         audio.playbackRate = parseFloat(document.getElementById('speedSelect').value || '1');
+        const objetivo = restauracionLecturaPendiente
+          ? restauracionLecturaPendiente.segundo
+          : (u && audio.currentTime < 1 && (progresoLectura.posiciones[u.numero] || 0) > 2
+            ? progresoLectura.posiciones[u.numero]
+            : null);
+        if (objetivo !== null && objetivo > 0.5) {
+          if (audio.readyState >= 1) {
+            reproducirDesdeSegundo(objetivo, true);
+          } else {
+            restauracionLecturaPendiente = { unidadNum: u.numero, segundo: objetivo };
+            audio.play().catch(err => console.warn('Error al reproducir:', err));
+          }
+          return;
+        }
         audio.play().catch(err => console.warn('Error al reproducir:', err));
       } else {
+        guardarProgresoLectura(true);
         audio.pause();
       }
     }
 
     function saltarSegundos(delta) {
       const audio = document.getElementById('mainAudio');
+      restauracionLecturaPendiente = null;
       audio.currentTime = Math.max(0, (audio.currentTime || 0) + delta);
+      guardarProgresoLectura(true, true);
     }
 
     function cambiarVelocidad(val) {
