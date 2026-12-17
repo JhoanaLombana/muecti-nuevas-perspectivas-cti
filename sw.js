@@ -1,4 +1,4 @@
-const CORE_CACHE = 'muecti-core-modulo4-memoria-audio-20261217';
+const CORE_CACHE = 'muecti-core-modulo4-u3-fechas-20261217';
 const UNIT_CACHE = 'muecti-unidades-v1';
 
 self.addEventListener('install', event => {
