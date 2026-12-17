@@ -7,7 +7,8 @@
     ['pacientes', '¿Qué aportan las asociaciones de pacientes a la investigación?', 'Pueden movilizar conocimientos de la experiencia, definir problemas y colaborar en la orientación de la investigación.', 'Su función se limita siempre a recibir resultados.', 'Garantizan por sí solas la validez de cualquier tratamiento.'],
     ['innovación', '¿Por qué estudiar la historia del concepto de innovación?', 'Permite comprender cómo han cambiado sus significados y valoraciones, y examinar críticamente su uso actual.', 'Porque su significado siempre ha sido idéntico.', 'Porque toda innovación produce necesariamente un beneficio social.'],
     ['instituciones', '¿Qué diferencia a las organizaciones de las instituciones en un sistema de innovación?', 'Las organizaciones son actores como empresas y universidades. Las instituciones comprenden reglas, normas y hábitos que orientan sus relaciones.', 'Son siempre términos equivalentes.', 'Las instituciones son exclusivamente edificios públicos.'],
-    ['política', '¿Qué debe examinarse al analizar una política científica?', 'Sus objetivos, actores, instrumentos y criterios de evaluación, junto con el contexto en que se aplica.', 'Solamente el número de investigadores.', 'Únicamente el presupuesto, con independencia de los objetivos.']
+    ['política', '¿Qué debe examinarse al analizar una política científica?', 'Sus objetivos, actores, instrumentos y criterios de evaluación, junto con el contexto en que se aplica.', 'Solamente el número de investigadores.', 'Únicamente el presupuesto, con independencia de los objetivos.'],
+    ['Harvey Brooks', '¿Qué diferencia la política para la ciencia de la ciencia para la política y cómo se articula el policy mix?', 'La política para la ciencia organiza y financia la investigación, mientras la ciencia para la política aporta evidencia para decisiones públicas; el policy mix busca que los distintos instrumentos interactúen con coherencia.', 'Ambas se reducen a otorgar incentivos fiscales sin coordinación institucional.', 'La evaluación científica solo debe usar métricas cuantitativas de publicaciones.']
   ];
 
   const activityBase = './Conversatorio_MECTI_sincronizado';
@@ -48,7 +49,8 @@
   }
 
   function prepare(record, index) {
-    const unidad = prepareUnit(record, index + 12);
+    const expectedNum = index < 8 ? index + 12 : index + 13;
+    const unidad = prepareUnit(record, expectedNum);
     const { parrafos } = unidad;
     const [anchor, pregunta, respuesta, ...distractores] = questions[index];
     const p = parrafos.find(p => p.texto.toLowerCase().includes(anchor)) || parrafos[0];
@@ -70,7 +72,7 @@
       const response = await fetch('./modulo4/lecturas.json');
       if (!response.ok) throw new Error('No se pudo obtener el módulo 4');
       const pack = await response.json();
-      if (pack.format !== 'muecti-hcm-v1' || !Array.isArray(pack.readings) || pack.readings.length !== 8) throw new Error('Módulo 4 incompleto');
+      if (pack.format !== 'muecti-hcm-v1' || !Array.isArray(pack.readings) || pack.readings.length !== 9) throw new Error('Módulo 4 incompleto');
       const prepared = pack.readings.map(prepare);
       for (const { unidad, cap, oral, concepto } of prepared) {
         DATA.unidades.push(unidad);
