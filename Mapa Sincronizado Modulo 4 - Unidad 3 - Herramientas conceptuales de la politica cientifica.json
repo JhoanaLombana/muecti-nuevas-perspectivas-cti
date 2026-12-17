@@ -1,0 +1,1946 @@
+{
+  "numero": 13,
+  "modulo": 4,
+  "nombre_base": "Modulo 4 - Unidad 3 - Herramientas conceptuales de la politica cientifica",
+  "titulo_corto": "Herramientas conceptuales de la política científica",
+  "etiqueta": "Unidad 3",
+  "asignatura": "Módulo 4 · Política científica",
+  "unidad_portada": "Módulo 4 · Unidad 3 · Herramientas conceptuales de la política científica",
+  "archivo_pdf": "Modulo 4 - Unidad 3 - Herramientas conceptuales de la politica cientifica.pdf",
+  "archivo_mp3": "Modulo 4 - Unidad 3 - Herramientas conceptuales de la politica cientifica.mp3",
+  "archivo_guion": "Guion Modulo 4 - Unidad 3 - Herramientas conceptuales de la politica cientifica.txt",
+  "total_paginas_pdf": 15,
+  "total_palabras": 6183,
+  "duracion_estimada_s": 2553.86,
+  "tamano_mb": 14.61,
+  "bloques_tts_mp3": 84,
+  "puntos_verificados_audio": [
+    {
+      "etiqueta": "Inicio",
+      "segundo": 0.0,
+      "verificado": true
+    },
+    {
+      "etiqueta": "Mitad",
+      "segundo": 1183.1,
+      "verificado": true
+    },
+    {
+      "etiqueta": "Final",
+      "segundo": 2547.29,
+      "verificado": true
+    }
+  ],
+  "secciones": [
+    {
+      "titulo": "Portada e identificación",
+      "pagina": 1,
+      "inicio_s": 0.0,
+      "tiempo_fmt": "00:00",
+      "parrafo_idx": 0,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "1. Introducción",
+      "pagina": 1,
+      "inicio_s": 7.68,
+      "tiempo_fmt": "00:08",
+      "parrafo_idx": 1,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "2. Marcos conceptuales clásicos",
+      "pagina": 1,
+      "inicio_s": 127.25,
+      "tiempo_fmt": "02:07",
+      "parrafo_idx": 5,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "Diferenciar ciencia e innovación",
+      "pagina": 2,
+      "inicio_s": 167.04,
+      "tiempo_fmt": "02:47",
+      "parrafo_idx": 7,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "2.1. El modelo lineal de la ciencia",
+      "pagina": 2,
+      "inicio_s": 305.54,
+      "tiempo_fmt": "05:06",
+      "parrafo_idx": 11,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "2.2. La política científica orientada por misiones",
+      "pagina": 3,
+      "inicio_s": 451.25,
+      "tiempo_fmt": "07:31",
+      "parrafo_idx": 16,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "2.3. Economía del cambio tecnológico",
+      "pagina": 4,
+      "inicio_s": 566.66,
+      "tiempo_fmt": "09:27",
+      "parrafo_idx": 20,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "3. Enfoques sociológicos y constructivistas",
+      "pagina": 4,
+      "inicio_s": 719.06,
+      "tiempo_fmt": "11:59",
+      "parrafo_idx": 25,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "3.1. Ciencia, tecnología y sociedad (CTS)",
+      "pagina": 5,
+      "inicio_s": 769.46,
+      "tiempo_fmt": "12:49",
+      "parrafo_idx": 27,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "3.2. El giro participativo",
+      "pagina": 5,
+      "inicio_s": 859.44,
+      "tiempo_fmt": "14:19",
+      "parrafo_idx": 30,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "3.3. Controversias sociotécnicas",
+      "pagina": 6,
+      "inicio_s": 1005.91,
+      "tiempo_fmt": "16:46",
+      "parrafo_idx": 35,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "4. Modelos contemporáneos de política científica",
+      "pagina": 6,
+      "inicio_s": 1108.01,
+      "tiempo_fmt": "18:28",
+      "parrafo_idx": 39,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "4.1. Investigación e Innovación Responsables (RRI)",
+      "pagina": 7,
+      "inicio_s": 1177.92,
+      "tiempo_fmt": "19:38",
+      "parrafo_idx": 41,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "4.2. Policy mix y coherencia de instrumentos",
+      "pagina": 7,
+      "inicio_s": 1320.38,
+      "tiempo_fmt": "22:00",
+      "parrafo_idx": 45,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "4.3. Ecosistemas y sistemas de innovación",
+      "pagina": 8,
+      "inicio_s": 1491.41,
+      "tiempo_fmt": "24:51",
+      "parrafo_idx": 51,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "4.4. Sistemas de asesoramiento científico",
+      "pagina": 9,
+      "inicio_s": 1660.25,
+      "tiempo_fmt": "27:40",
+      "parrafo_idx": 56,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "5. Evaluación de la política científica",
+      "pagina": 10,
+      "inicio_s": 1875.17,
+      "tiempo_fmt": "31:15",
+      "parrafo_idx": 63,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "6. Retos actuales en la política científica",
+      "pagina": 12,
+      "inicio_s": 2206.27,
+      "tiempo_fmt": "36:46",
+      "parrafo_idx": 72,
+      "precision_tiempo": "generado_por_segmento"
+    },
+    {
+      "titulo": "7. Conclusiones",
+      "pagina": 13,
+      "inicio_s": 2466.67,
+      "tiempo_fmt": "41:07",
+      "parrafo_idx": 79,
+      "precision_tiempo": "generado_por_segmento"
+    }
+  ],
+  "parrafos": [
+    {
+      "texto": "Audiolibro de estudio. Módulo 4, Unidad 3: Herramientas conceptuales de la política científica.",
+      "pagina_inicio": 1,
+      "pagina_fin": 1,
+      "paginas": [
+        1
+      ],
+      "seccion": "Portada e identificación",
+      "es_titulo": true,
+      "id": "u13_p0",
+      "indice": 0,
+      "inicio_s": 0.0,
+      "fin_s": 7.68,
+      "tiempo_fmt": "00:00",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "1. Introducción.",
+      "pagina_inicio": 1,
+      "pagina_fin": 1,
+      "paginas": [
+        1
+      ],
+      "seccion": "1. Introducción",
+      "es_titulo": true,
+      "id": "u13_p1",
+      "indice": 1,
+      "inicio_s": 7.68,
+      "fin_s": 10.08,
+      "tiempo_fmt": "00:08",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "La política científica constituye un ámbito fundamental para comprender cómo las sociedades contemporáneas organizan, orientan y legitiman la producción de conocimiento. Lejos de ser un mero ejercicio técnico o administrativo, la política científica es una herramienta estratégica para articular la relación entre ciencia, tecnología e innovación y los grandes desafíos sociales, económicos, ambientales y culturales. Como muestran las principales tradiciones de estudio –desde la economía evolucionista hasta los estudios sociales de la ciencia–, las políticas científicas no solo condicionan la disponibilidad de recursos, sino también las prioridades que se establecen, los futuros que se consideran deseables y las dinámicas institucionales que permiten o dificultan que el conocimiento circule y produzca valor.",
+      "pagina_inicio": 1,
+      "pagina_fin": 1,
+      "paginas": [
+        1
+      ],
+      "seccion": "1. Introducción",
+      "es_titulo": false,
+      "id": "u13_p2",
+      "indice": 2,
+      "inicio_s": 10.08,
+      "fin_s": 55.46,
+      "tiempo_fmt": "00:10",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El objetivo de este documento es ofrecer un recorrido por los marcos conceptuales que históricamente han definido la política científica y por los enfoques contemporáneos que buscan responder a las transformaciones del sistema científico-tecnológico. Nos interesa especialmente comprender qué concepción de la ciencia subyace a cada modelo y qué consecuencias tiene para el diseño de las políticas públicas.",
+      "pagina_inicio": 1,
+      "pagina_fin": 1,
+      "paginas": [
+        1
+      ],
+      "seccion": "1. Introducción",
+      "es_titulo": false,
+      "id": "u13_p3",
+      "indice": 3,
+      "inicio_s": 55.46,
+      "fin_s": 77.18,
+      "tiempo_fmt": "00:55",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Conviene comenzar con una distinción clásica, asociada a Harvey Brooks: la política para la ciencia (policy for science) y la ciencia para la política (science for policy). La primera se ocupa de las decisiones públicas que organizan y orientan la investigación: cuánto financiar, qué infraestructuras construir, cómo formar investigadores o qué prioridades establecer. La segunda se refiere al uso del conocimiento científico para informar decisiones públicas en ámbitos como la salud, la energía o el medio ambiente. Pensemos en una convocatoria de investigación sobre contaminación atmosférica y en un informe científico que sirve para establecer límites de emisiones: son dos formas distintas, aunque relacionadas, de interacción entre ciencia y política. Esta distinción nos permitirá entender por qué el asesoramiento científico ocupa un lugar en este documento.",
+      "pagina_inicio": 1,
+      "pagina_fin": 1,
+      "paginas": [
+        1
+      ],
+      "seccion": "1. Introducción",
+      "es_titulo": false,
+      "id": "u13_p4",
+      "indice": 4,
+      "inicio_s": 77.18,
+      "fin_s": 127.25,
+      "tiempo_fmt": "01:17",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "2. Marcos conceptuales clásicos.",
+      "pagina_inicio": 1,
+      "pagina_fin": 1,
+      "paginas": [
+        1
+      ],
+      "seccion": "2. Marcos conceptuales clásicos",
+      "es_titulo": true,
+      "id": "u13_p5",
+      "indice": 5,
+      "inicio_s": 127.25,
+      "fin_s": 130.61,
+      "tiempo_fmt": "02:07",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Los marcos conceptuales clásicos constituyen la base sobre la cual se ha estructurado históricamente la política científica en la mayor parte de los países industrializados y, más recientemente, en economías emergentes. Comprender estos marcos es fundamental porque permiten identificar los supuestos, las prioridades y las formas de intervención pública que han moldeado la relación entre ciencia, tecnología y sociedad desde mediados del siglo XX. Aunque muchos de ellos han sido objeto de revisión y crítica, continúan influyendo en el modo en que los gobiernos diseñan políticas, asignan recursos y organizan sus sistemas científicos.",
+      "pagina_inicio": 1,
+      "pagina_fin": 1,
+      "paginas": [
+        1
+      ],
+      "seccion": "2. Marcos conceptuales clásicos",
+      "es_titulo": false,
+      "id": "u13_p6",
+      "indice": 6,
+      "inicio_s": 130.61,
+      "fin_s": 167.04,
+      "tiempo_fmt": "02:11",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Diferenciar ciencia e innovación: tensiones y convergencias en la política contemporánea.",
+      "pagina_inicio": 2,
+      "pagina_fin": 2,
+      "paginas": [
+        2
+      ],
+      "seccion": "Diferenciar ciencia e innovación",
+      "es_titulo": true,
+      "id": "u13_p7",
+      "indice": 7,
+      "inicio_s": 167.04,
+      "fin_s": 172.94,
+      "tiempo_fmt": "02:47",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Antes de profundizar en los modelos clásicos, es necesario distinguir entre política científica y política de innovación, dos ámbitos que, aunque estrechamente relacionados, se originaron con finalidades distintas. La política científica, en su sentido más estricto, surgió orientada a garantizar la producción y transmisión del conocimiento. Buscaba consolidar infraestructuras científicas, formar capital humano altamente cualificado, fomentar la investigación básica y aplicada y asegurar la autonomía y estabilidad de las instituciones científicas. Esta orientación respondía a una concepción según la cual la ciencia debía avanzar libremente para generar nuevos conocimientos que, en última instancia, revertirían en beneficios sociales y económicos.",
+      "pagina_inicio": 2,
+      "pagina_fin": 2,
+      "paginas": [
+        2
+      ],
+      "seccion": "Diferenciar ciencia e innovación",
+      "es_titulo": false,
+      "id": "u13_p8",
+      "indice": 8,
+      "inicio_s": 172.94,
+      "fin_s": 217.2,
+      "tiempo_fmt": "02:53",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "La política de innovación, por su parte, se configuró alrededor de la idea de que una parte del valor económico y social del conocimiento se materializa cuando puede ser aplicado o transformado en procesos, productos o servicios que mejoren la competitividad y el bienestar. Su foco se situó en los mecanismos que permiten que el conocimiento circule, se adapte y sea absorbido por empresas y organizaciones. Este enfoque introdujo preocupaciones relacionadas con la productividad, el desarrollo industrial, la difusión tecnológica y la modernización del tejido productivo.",
+      "pagina_inicio": 2,
+      "pagina_fin": 2,
+      "paginas": [
+        2
+      ],
+      "seccion": "Diferenciar ciencia e innovación",
+      "es_titulo": false,
+      "id": "u13_p9",
+      "indice": 9,
+      "inicio_s": 217.2,
+      "fin_s": 249.77,
+      "tiempo_fmt": "03:37",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Durante las últimas décadas ambas políticas han tendido a converger. La presión creciente por justificar el gasto público en ciencia en términos de impacto económico y social, la adopción de estructuras institucionales conjuntas —como ministerios o leyes de ciencia, tecnología e innovación— y la influencia de modelos como los sistemas de innovación o las políticas orientadas por misiones han contribuido a integrar ciencia e innovación en marcos conceptuales y normativos comunes. Esta convergencia ha permitido articular políticas más cohesivas y vinculadas a desafíos estratégicos, pero también ha generado ciertos riesgos: la subordinación de la ciencia básica a prioridades de corto plazo, la homogeneización de las agendas científicas y la adopción de métricas que no siempre capturan adecuadamente el valor del conocimiento. Por ello, mantener una distinción conceptual entre ambas áreas resulta fundamental para apreciar la evolución histórica y los fundamentos de los modelos que se expondrán a continuación.",
+      "pagina_inicio": 2,
+      "pagina_fin": 2,
+      "paginas": [
+        2
+      ],
+      "seccion": "Diferenciar ciencia e innovación",
+      "es_titulo": false,
+      "id": "u13_p10",
+      "indice": 10,
+      "inicio_s": 249.77,
+      "fin_s": 305.54,
+      "tiempo_fmt": "04:10",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "2.1. El modelo lineal de la ciencia.",
+      "pagina_inicio": 2,
+      "pagina_fin": 2,
+      "paginas": [
+        2
+      ],
+      "seccion": "2.1. El modelo lineal de la ciencia",
+      "es_titulo": true,
+      "id": "u13_p11",
+      "indice": 11,
+      "inicio_s": 305.54,
+      "fin_s": 309.46,
+      "tiempo_fmt": "05:06",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El modelo lineal constituye uno de los pilares conceptuales sobre los que se configuró la política científica moderna. Su origen se encuentra en el contexto de la posguerra, un periodo en el que los gobiernos occidentales tomaron plena conciencia del papel decisivo que la ciencia había desempeñado durante la Segunda Guerra Mundial. Tecnologías como el radar, la energía nuclear, los antibióticos o los avances en aeronáutica consolidaron la idea de que el dominio científico representaba un factor estratégico para la seguridad, el desarrollo y el liderazgo internacional.",
+      "pagina_inicio": 2,
+      "pagina_fin": 2,
+      "paginas": [
+        2
+      ],
+      "seccion": "2.1. El modelo lineal de la ciencia",
+      "es_titulo": false,
+      "id": "u13_p12",
+      "indice": 12,
+      "inicio_s": 309.46,
+      "fin_s": 341.4,
+      "tiempo_fmt": "05:09",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "En este marco, el informe Science, the Endless Frontier, elaborado por Vannevar Bush en 1945 y entregado al presidente Harry S. Truman, supuso un punto de inflexión. Bush defendía la financiación pública sostenida de la investigación básica y la autonomía de los investigadores. Conviene precisar, como señala Godin (2006), que el informe no formuló explícitamente la secuencia que después se conocería como modelo lineal. Esta se consolidó históricamente como una representación del tránsito desde la investigación básica hacia la investigación aplicada, el desarrollo tecnológico, la producción y la comercialización.",
+      "pagina_inicio": 2,
+      "pagina_fin": 3,
+      "paginas": [
+        2,
+        3
+      ],
+      "seccion": "2.1. El modelo lineal de la ciencia",
+      "es_titulo": false,
+      "id": "u13_p13",
+      "indice": 13,
+      "inicio_s": 341.4,
+      "fin_s": 378.31,
+      "tiempo_fmt": "05:41",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Aunque este modelo simplificaba en exceso la complejidad real del proceso científico-tecnológico, fue extremadamente influyente. Permitió justificar la creación de grandes agencias públicas de financiación, la expansión de universidades y centros de investigación y la institucionalización de mecanismos estables para evaluar y planificar la investigación. Su claridad conceptual ayudó a definir funciones diferenciadas: la ciencia producía conocimiento, la industria lo transformaba y la sociedad obtenía beneficios en forma de progreso y bienestar.",
+      "pagina_inicio": 3,
+      "pagina_fin": 3,
+      "paginas": [
+        3
+      ],
+      "seccion": "2.1. El modelo lineal de la ciencia",
+      "es_titulo": false,
+      "id": "u13_p14",
+      "indice": 14,
+      "inicio_s": 378.31,
+      "fin_s": 410.3,
+      "tiempo_fmt": "06:18",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Con el paso del tiempo, sin embargo, se evidenciaron sus limitaciones. Numerosos estudios empíricos demostraron que la innovación rara vez sigue una trayectoria secuencial y que, en realidad, los procesos innovadores son interactivos, dependen de múltiples retroalimentaciones entre ciencia y tecnología y están influidos por factores como la demanda del mercado, los contextos organizativos y las capacidades institucionales. A pesar de estas críticas, el modelo lineal continúa impregnando determinadas formas de justificar la inversión en investigación. No obstante, financiar ciencia básica con criterios de excelencia no implica necesariamente asumir que toda innovación sigue una trayectoria lineal.",
+      "pagina_inicio": 3,
+      "pagina_fin": 3,
+      "paginas": [
+        3
+      ],
+      "seccion": "2.1. El modelo lineal de la ciencia",
+      "es_titulo": false,
+      "id": "u13_p15",
+      "indice": 15,
+      "inicio_s": 410.3,
+      "fin_s": 451.25,
+      "tiempo_fmt": "06:50",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "2.2. La política científica orientada por misiones.",
+      "pagina_inicio": 3,
+      "pagina_fin": 3,
+      "paginas": [
+        3
+      ],
+      "seccion": "2.2. La política científica orientada por misiones",
+      "es_titulo": true,
+      "id": "u13_p16",
+      "indice": 16,
+      "inicio_s": 451.25,
+      "fin_s": 456.1,
+      "tiempo_fmt": "07:31",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "La política orientada por misiones comparte con el modelo lineal la importancia atribuida a la investigación pública, pero responde a una lógica distinta: parte de un objetivo estratégico y moviliza los conocimientos y capacidades necesarios para alcanzarlo. Entre sus antecedentes encontramos el programa Apolo estadounidense y los programas aeroespaciales soviéticos. Las misiones contemporáneas, recuperadas en buena medida por Mazzucato (2018), no presuponen una secuencia fija de investigación y desarrollo, sino que pueden combinar experimentación, regulación, financiación y aprendizaje.",
+      "pagina_inicio": 3,
+      "pagina_fin": 3,
+      "paginas": [
+        3
+      ],
+      "seccion": "2.2. La política científica orientada por misiones",
+      "es_titulo": false,
+      "id": "u13_p17",
+      "indice": 17,
+      "inicio_s": 456.1,
+      "fin_s": 490.46,
+      "tiempo_fmt": "07:36",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Una misión se caracteriza por su orientación hacia un propósito específico y claramente definido, que puede abarcar desde la conquista del espacio hasta la erradicación de enfermedades o la transición energética. Para alcanzarlo, se requiere la integración de distintos niveles de investigación —básica, aplicada y de desarrollo tecnológico—, así como la coordinación entre instituciones públicas, empresas privadas, organismos reguladores y, cada vez con más frecuencia, la ciudadanía. Este enfoque reconoce que los grandes desafíos sociales no pueden resolverse únicamente mediante la generación de conocimiento, sino mediante la articulación de políticas coherentes y la construcción de alianzas.",
+      "pagina_inicio": 3,
+      "pagina_fin": 3,
+      "paginas": [
+        3
+      ],
+      "seccion": "2.2. La política científica orientada por misiones",
+      "es_titulo": false,
+      "id": "u13_p18",
+      "indice": 18,
+      "inicio_s": 490.46,
+      "fin_s": 529.97,
+      "tiempo_fmt": "08:10",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Horizonte Europa (2021–2027) incorpora cinco misiones: adaptación al cambio climático; cáncer; restauración de océanos y aguas; ciudades climáticamente neutras e inteligentes; y un pacto sobre el suelo para Europa. A diferencia del programa Apolo, cuyo objetivo tecnológico estaba relativamente delimitado, estas misiones requieren cambios en prácticas sociales, instituciones y sistemas productivos. Pensemos en una ciudad que aspira a la neutralidad climática: no basta con disponer de vehículos eléctricos; hay que intervenir también en el transporte público, la vivienda, la planificación urbana y los hábitos de movilidad.",
+      "pagina_inicio": 3,
+      "pagina_fin": 3,
+      "paginas": [
+        3
+      ],
+      "seccion": "2.2. La política científica orientada por misiones",
+      "es_titulo": false,
+      "id": "u13_p19",
+      "indice": 19,
+      "inicio_s": 529.97,
+      "fin_s": 566.66,
+      "tiempo_fmt": "08:50",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "2.3. Economía del cambio tecnológico: enfoques neoclásicos y evolucionistas.",
+      "pagina_inicio": 4,
+      "pagina_fin": 4,
+      "paginas": [
+        4
+      ],
+      "seccion": "2.3. Economía del cambio tecnológico",
+      "es_titulo": true,
+      "id": "u13_p20",
+      "indice": 20,
+      "inicio_s": 566.66,
+      "fin_s": 573.1,
+      "tiempo_fmt": "09:27",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "La economía del cambio tecnológico ha desempeñado un papel fundamental en la formación de políticas científicas y de innovación. Su contribución ha consistido en proporcionar marcos interpretativos que permiten explicar por qué surgen las innovaciones, cómo se difunden y qué tipo de fallos justifican la intervención pública.",
+      "pagina_inicio": 4,
+      "pagina_fin": 4,
+      "paginas": [
+        4
+      ],
+      "seccion": "2.3. Economía del cambio tecnológico",
+      "es_titulo": false,
+      "id": "u13_p21",
+      "indice": 21,
+      "inicio_s": 573.1,
+      "fin_s": 591.1,
+      "tiempo_fmt": "09:33",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "En los modelos neoclásicos tradicionales de crecimiento, el progreso tecnológico se trataba a menudo como exógeno, aunque desarrollos posteriores incorporaron mecanismos endógenos. Una justificación económica clásica de la intervención pública procede de Arrow (1962): la incertidumbre y las dificultades para apropiarse de todos los beneficios del conocimiento pueden hacer que la inversión privada en investigación sea inferior a la socialmente deseable. De ahí el recurso a subvenciones, incentivos fiscales y financiación pública de la investigación.",
+      "pagina_inicio": 4,
+      "pagina_fin": 4,
+      "paginas": [
+        4
+      ],
+      "seccion": "2.3. Economía del cambio tecnológico",
+      "es_titulo": false,
+      "id": "u13_p22",
+      "indice": 22,
+      "inicio_s": 591.1,
+      "fin_s": 622.15,
+      "tiempo_fmt": "09:51",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El enfoque evolucionista, sistematizado por Nelson y Winter (1982), surgió como una crítica a esta visión estática y ahistórica. Frente al supuesto de racionalidad plena y equilibrio, la economía evolucionista entiende la innovación como un proceso dinámico, caracterizado por la incertidumbre, la interacción y la dependencia de trayectorias tecnológicas previas. En este marco, la tecnología es endógena, las rutinas organizativas y los mecanismos de aprendizaje desempeñan un papel central y las instituciones moldean profundamente la dirección y el ritmo del cambio tecnológico.",
+      "pagina_inicio": 4,
+      "pagina_fin": 4,
+      "paginas": [
+        4
+      ],
+      "seccion": "2.3. Economía del cambio tecnológico",
+      "es_titulo": false,
+      "id": "u13_p23",
+      "indice": 23,
+      "inicio_s": 622.15,
+      "fin_s": 655.94,
+      "tiempo_fmt": "10:22",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Desde esta perspectiva, la intervención pública no se justifica solo por fallos de mercado, sino por fallos sistémicos, es decir, por deficiencias en la articulación del sistema de innovación: conexiones débiles entre actores, falta de capacidades tecnológicas, marcos institucionales inadecuados o escasa coordinación entre ciencia, industria y Estado. Este enfoque ha tenido especial influencia en regiones como América Latina, donde el análisis de capacidades productivas, las desigualdades estructurales y la debilidad institucional ha sido crucial para comprender las limitaciones del desarrollo tecnológico. Allí, la perspectiva evolucionista permitió poner el foco no solo en la producción de conocimiento, sino también en la articulación entre sistemas educativos, estructuras industriales, instituciones científicas y marcos regulatorios. Esta mirada ha contribuido a visibilizar la importancia de las capacidades locales, de la construcción institucional y del fortalecimiento de los vínculos entre actores, elementos muchas veces invisibilizados en los modelos más centrados en la dinámica de los mercados.",
+      "pagina_inicio": 4,
+      "pagina_fin": 4,
+      "paginas": [
+        4
+      ],
+      "seccion": "2.3. Economía del cambio tecnológico",
+      "es_titulo": false,
+      "id": "u13_p24",
+      "indice": 24,
+      "inicio_s": 655.94,
+      "fin_s": 719.06,
+      "tiempo_fmt": "10:56",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "3. Enfoques sociológicos y constructivistas.",
+      "pagina_inicio": 4,
+      "pagina_fin": 4,
+      "paginas": [
+        4
+      ],
+      "seccion": "3. Enfoques sociológicos y constructivistas",
+      "es_titulo": true,
+      "id": "u13_p25",
+      "indice": 25,
+      "inicio_s": 719.06,
+      "fin_s": 722.88,
+      "tiempo_fmt": "11:59",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Los enfoques sociológicos y constructivistas han ampliado de forma decisiva la comprensión de la ciencia y su relación con la sociedad, ofreciendo una mirada que trasciende las perspectivas más tradicionales centradas exclusivamente en la producción de conocimiento o en la dinámica económica del cambio tecnológico. Mientras que los marcos clásicos trataban la ciencia como una actividad relativamente autónoma, guiada por lógicas internas de descubrimiento y validación, las aproximaciones sociológicas han insistido en su carácter profundamente social, situado e históricamente contingente. Esto ha permitido analizar la ciencia no solo como un conjunto de métodos y resultados, sino como una práctica cultural, institucional y política, en la que intervienen valores, intereses, relaciones de poder y formas diversas de participación.",
+      "pagina_inicio": 4,
+      "pagina_fin": 4,
+      "paginas": [
+        4
+      ],
+      "seccion": "3. Enfoques sociológicos y constructivistas",
+      "es_titulo": false,
+      "id": "u13_p26",
+      "indice": 26,
+      "inicio_s": 722.88,
+      "fin_s": 769.46,
+      "tiempo_fmt": "12:03",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "3.1. Ciencia, tecnología y sociedad (CTS).",
+      "pagina_inicio": 5,
+      "pagina_fin": 5,
+      "paginas": [
+        5
+      ],
+      "seccion": "3.1. Ciencia, tecnología y sociedad (CTS)",
+      "es_titulo": true,
+      "id": "u13_p27",
+      "indice": 27,
+      "inicio_s": 769.46,
+      "fin_s": 774.14,
+      "tiempo_fmt": "12:49",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El campo de Ciencia, Tecnología y Sociedad (CTS) emergió en las décadas de 1960 y 1970 como una corriente interdisciplinar que integra sociología, filosofía, historia de la ciencia y estudios culturales. Su aportación principal ha sido desmontar la idea de que la ciencia es una actividad neutral o totalmente independiente del contexto social. Por el contrario, CTS sostiene que el conocimiento científico es resultado de prácticas situadas, negociaciones entre investigadores, acuerdos institucionales, intereses económicos y expectativas sociales. Autores clave como Thomas Kuhn, Bruno Latour, Michel Callon, Sheila Jasanoff o Brian Wynne mostraron que la ciencia es un proceso colectivo en el que intervienen múltiples dimensiones más allá de la metodología científica estricta.",
+      "pagina_inicio": 5,
+      "pagina_fin": 5,
+      "paginas": [
+        5
+      ],
+      "seccion": "3.1. Ciencia, tecnología y sociedad (CTS)",
+      "es_titulo": false,
+      "id": "u13_p28",
+      "indice": 28,
+      "inicio_s": 774.14,
+      "fin_s": 821.11,
+      "tiempo_fmt": "12:54",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Este enfoque contribuyó a desplazar la mirada hacia los procesos de producción de conocimiento, destacando cómo factores aparentemente externos —como la financiación, las prioridades políticas, los valores culturales o las relaciones entre expertos y ciudadanía— influyen en la definición de problemas, en la elección de métodos y en la interpretación de resultados. La política científica, desde esta perspectiva, adquiere un significado más amplio: no solo se trata de organizar la investigación, sino también de comprender cómo se legitima el conocimiento, cómo se distribuye la autoridad experta y cómo influyen los contextos institucionales en las dinámicas científicas.",
+      "pagina_inicio": 5,
+      "pagina_fin": 5,
+      "paginas": [
+        5
+      ],
+      "seccion": "3.1. Ciencia, tecnología y sociedad (CTS)",
+      "es_titulo": false,
+      "id": "u13_p29",
+      "indice": 29,
+      "inicio_s": 821.11,
+      "fin_s": 859.44,
+      "tiempo_fmt": "13:41",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "3.2. El giro participativo.",
+      "pagina_inicio": 5,
+      "pagina_fin": 5,
+      "paginas": [
+        5
+      ],
+      "seccion": "3.2. El giro participativo",
+      "es_titulo": true,
+      "id": "u13_p30",
+      "indice": 30,
+      "inicio_s": 859.44,
+      "fin_s": 862.82,
+      "tiempo_fmt": "14:19",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Uno de los desarrollos más influyentes dentro de los estudios CTS ha sido el llamado “giro participativo”, que cuestiona la separación tradicional entre expertos y público. Este giro parte de la premisa de que las decisiones sobre ciencia y tecnología tienen profundas implicaciones sociales, éticas y ambientales, por lo que no pueden quedar exclusivamente en manos de expertos o tecnócratas. A partir de los años noventa, numerosos gobiernos y organizaciones internacionales comenzaron a incorporar mecanismos para incluir a la ciudadanía en la toma de decisiones relacionadas con la ciencia, dando lugar a modelos más abiertos y democráticos de gobernanza tecnocientífica.",
+      "pagina_inicio": 5,
+      "pagina_fin": 5,
+      "paginas": [
+        5
+      ],
+      "seccion": "3.2. El giro participativo",
+      "es_titulo": false,
+      "id": "u13_p31",
+      "indice": 31,
+      "inicio_s": 862.82,
+      "fin_s": 901.03,
+      "tiempo_fmt": "14:23",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Estos mecanismos pueden adoptar formas diversas —foros deliberativos, jurados ciudadanos, presupuestos participativos científicos, consultas públicas, laboratorios vivientes, procesos de co-creación—, pero todos comparten la idea de que la legitimidad de las políticas científicas aumenta cuando se amplía el repertorio de actores involucrados. Además, la participación ciudadana no solo responde a una exigencia democrática, sino a una necesidad epistemológica: los problemas contemporáneos, como el cambio climático, las pandemias o la inteligencia artificial, requieren integrar conocimientos expertos con saberes locales, experiencias cotidianas y valores sociales que no pueden ser capturados únicamente por disciplinas científicas.",
+      "pagina_inicio": 5,
+      "pagina_fin": 5,
+      "paginas": [
+        5
+      ],
+      "seccion": "3.2. El giro participativo",
+      "es_titulo": false,
+      "id": "u13_p32",
+      "indice": 32,
+      "inicio_s": 901.03,
+      "fin_s": 942.74,
+      "tiempo_fmt": "15:01",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Este giro participativo ha tenido implicaciones profundas para la política científica, al introducir la noción de que la calidad de una decisión pública depende no solo de la calidad de la evidencia, sino también de la inclusividad del proceso mediante el cual se construye dicha evidencia. Se trata, por tanto, de un cambio que redefine la frontera entre ciencia y sociedad y que invita a repensar la forma en que se conciben las instituciones científicas y sus mecanismos de gobernanza.",
+      "pagina_inicio": 5,
+      "pagina_fin": 5,
+      "paginas": [
+        5
+      ],
+      "seccion": "3.2. El giro participativo",
+      "es_titulo": false,
+      "id": "u13_p33",
+      "indice": 33,
+      "inicio_s": 942.74,
+      "fin_s": 969.34,
+      "tiempo_fmt": "15:43",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Un caso clásico es el estudio de Brian Wynne (1992) sobre los ganaderos de Cumbria, en el Reino Unido, tras el accidente de Chernóbil. Las restricciones sobre el ganado se apoyaban en previsiones científicas que no tuvieron suficientemente en cuenta las características locales de los suelos y las prácticas ganaderas. Los agricultores poseían conocimientos sobre el territorio y el manejo de los animales que podían ayudar a contextualizar las recomendaciones. El caso muestra que la participación no consiste en sustituir la evidencia científica por opiniones, sino en reconocer conocimientos relevantes que pueden quedar fuera del análisis experto.",
+      "pagina_inicio": 6,
+      "pagina_fin": 6,
+      "paginas": [
+        6
+      ],
+      "seccion": "3.2. El giro participativo",
+      "es_titulo": false,
+      "id": "u13_p34",
+      "indice": 34,
+      "inicio_s": 969.34,
+      "fin_s": 1005.91,
+      "tiempo_fmt": "16:09",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "3.3. Controversias sociotécnicas.",
+      "pagina_inicio": 6,
+      "pagina_fin": 6,
+      "paginas": [
+        6
+      ],
+      "seccion": "3.3. Controversias sociotécnicas",
+      "es_titulo": true,
+      "id": "u13_p35",
+      "indice": 35,
+      "inicio_s": 1005.91,
+      "fin_s": 1009.85,
+      "tiempo_fmt": "16:46",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Las controversias sociotécnicas constituyen uno de los objetos de estudio más valiosos de los enfoques sociológicos, ya que permiten observar en tiempo real cómo distintas comunidades sociales disputan significados, evidencias y valores en torno a problemas científicos o tecnológicos. Estas controversias pueden surgir en ámbitos muy variados —desde la energía nuclear hasta los alimentos transgénicos, las vacunas, los biomateriales, la inteligencia artificial o la edición genética— y suelen implicar tensiones entre expertos, instituciones, ciudadanos, organizaciones sociales y medios de comunicación.",
+      "pagina_inicio": 6,
+      "pagina_fin": 6,
+      "paginas": [
+        6
+      ],
+      "seccion": "3.3. Controversias sociotécnicas",
+      "es_titulo": false,
+      "id": "u13_p36",
+      "indice": 36,
+      "inicio_s": 1009.85,
+      "fin_s": 1045.27,
+      "tiempo_fmt": "16:50",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Lo relevante de estas controversias no es únicamente la existencia de desacuerdo, sino lo que revelan sobre el funcionamiento de la ciencia en contextos políticos contemporáneos: muestran cómo la evidencia es interpretada y re-interpretada en función de intereses, valores y expectativas; ponen de manifiesto las desigualdades en el acceso al conocimiento y la autoridad experta; y evidencian la necesidad de mecanismos institucionales capaces de gestionar la incertidumbre, la pluralidad y el conflicto.",
+      "pagina_inicio": 6,
+      "pagina_fin": 6,
+      "paginas": [
+        6
+      ],
+      "seccion": "3.3. Controversias sociotécnicas",
+      "es_titulo": false,
+      "id": "u13_p37",
+      "indice": 37,
+      "inicio_s": 1045.27,
+      "fin_s": 1074.07,
+      "tiempo_fmt": "17:25",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Desde el punto de vista de la política científica, el análisis de controversias ofrece aprendizajes fundamentales. Enseña que la comunicación científica no puede entenderse como una simple transmisión de hechos desde los expertos hacia el público, sino como un proceso bidireccional en el que entran en juego percepciones, emociones, experiencias y marcos culturales. También subraya la importancia de diseñar políticas capaces de anticipar tensiones, promover la confianza pública, garantizar la transparencia y abrir espacios de deliberación que faciliten la construcción colectiva de soluciones.",
+      "pagina_inicio": 6,
+      "pagina_fin": 6,
+      "paginas": [
+        6
+      ],
+      "seccion": "3.3. Controversias sociotécnicas",
+      "es_titulo": false,
+      "id": "u13_p38",
+      "indice": 38,
+      "inicio_s": 1074.07,
+      "fin_s": 1108.01,
+      "tiempo_fmt": "17:54",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "4. Modelos contemporáneos de política científica.",
+      "pagina_inicio": 6,
+      "pagina_fin": 6,
+      "paginas": [
+        6
+      ],
+      "seccion": "4. Modelos contemporáneos de política científica",
+      "es_titulo": true,
+      "id": "u13_p39",
+      "indice": 39,
+      "inicio_s": 1108.01,
+      "fin_s": 1111.94,
+      "tiempo_fmt": "18:28",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Los modelos contemporáneos de política científica representan un cambio profundo respecto a los enfoques clásicos descritos anteriormente. Mientras que los primeros modelos se centraban en la organización de la ciencia y en justificar la inversión pública a partir de premisas sobre la producción de conocimiento, los enfoques actuales buscan responder a transformaciones mucho más complejas relacionadas con la globalización, las transiciones tecnológicas, las incertidumbres ambientales, los cambios institucionales y la creciente demanda social de participación y transparencia. Estos modelos ya no conciben la política científica como una herramienta unidireccional cuyo propósito principal sea fomentar la investigación básica o promover la innovación industrial; más bien, la entienden como un proceso dinámico y relacional en el que interactúan múltiples actores, intereses, valores y visiones de futuro. En este sentido, los modelos contemporáneos suponen un desplazamiento conceptual importante: la ciencia deja de ser tratada como un sistema aislado y pasa a ser vista como parte de un entramado sociotécnico más amplio, cuya orientación debe ser objeto de gobernanza activa.",
+      "pagina_inicio": 6,
+      "pagina_fin": 7,
+      "paginas": [
+        6,
+        7
+      ],
+      "seccion": "4. Modelos contemporáneos de política científica",
+      "es_titulo": false,
+      "id": "u13_p40",
+      "indice": 40,
+      "inicio_s": 1111.94,
+      "fin_s": 1177.92,
+      "tiempo_fmt": "18:32",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "4.1. Investigación e Innovación Responsables (RRI).",
+      "pagina_inicio": 7,
+      "pagina_fin": 7,
+      "paginas": [
+        7
+      ],
+      "seccion": "4.1. Investigación e Innovación Responsables (RRI)",
+      "es_titulo": true,
+      "id": "u13_p41",
+      "indice": 41,
+      "inicio_s": 1177.92,
+      "fin_s": 1183.1,
+      "tiempo_fmt": "19:38",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El enfoque de Investigación e Innovación Responsables (Responsible Research and Innovation, RRI) surgió como respuesta a las crecientes tensiones entre el avance científico-tecnológico y los impactos sociales, éticos y ambientales que pueden derivarse de dicho avance. La aparición de tecnologías disruptivas —como la biotecnología, la inteligencia artificial, la nanotecnología o la edición genética— obligó a replantear la idea de que el progreso tecnológico es inevitablemente positivo o que su dirección puede dejarse a merced de la dinámica interna de los laboratorios o del mercado. Frente a estas nociones, RRI propone que la investigación y la innovación deben orientarse teniendo en cuenta valores sociales ampliamente compartidos, así como las expectativas, preocupaciones y perspectivas de la ciudadanía.",
+      "pagina_inicio": 7,
+      "pagina_fin": 7,
+      "paginas": [
+        7
+      ],
+      "seccion": "4.1. Investigación e Innovación Responsables (RRI)",
+      "es_titulo": false,
+      "id": "u13_p42",
+      "indice": 42,
+      "inicio_s": 1183.1,
+      "fin_s": 1229.76,
+      "tiempo_fmt": "19:43",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Stilgoe, Owen y Macnaghten (2013) sistematizan este enfoque alrededor de cuatro principios que buscan integrar la dimensión ética y social en todas las etapas del proceso científico. La anticipación, por ejemplo, obliga a considerar desde etapas tempranas los posibles impactos o consecuencias de una investigación; la reflexividad invita a que investigadores e instituciones examinen sus propios supuestos y responsabilidades; la inclusión abre la puerta a la participación de actores no expertos que aportan conocimientos situados y perspectivas diversas; y la capacidad de respuesta señala la importancia de adaptar o reorientar proyectos cuando emergen nuevas evidencias o preocupaciones sociales. Se trata, por tanto, de un marco que rechaza la idea de una ciencia neutral y que sostiene que la orientación del desarrollo tecnocientífico debe ser objeto de deliberación democrática.",
+      "pagina_inicio": 7,
+      "pagina_fin": 7,
+      "paginas": [
+        7
+      ],
+      "seccion": "4.1. Investigación e Innovación Responsables (RRI)",
+      "es_titulo": false,
+      "id": "u13_p43",
+      "indice": 43,
+      "inicio_s": 1229.76,
+      "fin_s": 1278.91,
+      "tiempo_fmt": "20:30",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "La Unión Europea impulsó explícitamente la RRI en Horizonte 2020, en particular a través de Ciencia con y para la Sociedad. En Horizonte Europa varios de sus componentes —ética, igualdad de género, ciencia abierta y participación ciudadana— se integran en instrumentos y requisitos específicos, sin que ello equivalga a un requisito uniforme de RRI para todos los proyectos. Un ejemplo práctico fue RRI Tools (2014–2016), proyecto europeo que reunió recursos y herramientas para que investigadores, financiadores, empresas y organizaciones sociales incorporasen la responsabilidad a sus prácticas. Su interés reside en trasladar un marco normativo a procedimientos concretos de trabajo.",
+      "pagina_inicio": 7,
+      "pagina_fin": 7,
+      "paginas": [
+        7
+      ],
+      "seccion": "4.1. Investigación e Innovación Responsables (RRI)",
+      "es_titulo": false,
+      "id": "u13_p44",
+      "indice": 44,
+      "inicio_s": 1278.91,
+      "fin_s": 1320.38,
+      "tiempo_fmt": "21:19",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "4.2. Policy mix y coherencia de instrumentos.",
+      "pagina_inicio": 7,
+      "pagina_fin": 7,
+      "paginas": [
+        7
+      ],
+      "seccion": "4.2. Policy mix y coherencia de instrumentos",
+      "es_titulo": true,
+      "id": "u13_p45",
+      "indice": 45,
+      "inicio_s": 1320.38,
+      "fin_s": 1324.78,
+      "tiempo_fmt": "22:00",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "A medida que los sistemas de ciencia y tecnología se han vuelto más complejos, las políticas públicas han pasado de emplear unos pocos instrumentos tradicionales (como subvenciones a la I+D o incentivos fiscales) a desplegar una combinación diversa de mecanismos: regulación, programas de emprendimiento, compras públicas de innovación, plataformas tecnológicas, financiación por misiones, diplomacia científica, cooperación internacional, entre otros. Esta proliferación de instrumentos plantea un desafío central: cómo garantizar que todos ellos sean coherentes y se refuercen mutuamente. De ahí surge el concepto de policy mix.",
+      "pagina_inicio": 7,
+      "pagina_fin": 7,
+      "paginas": [
+        7
+      ],
+      "seccion": "4.2. Policy mix y coherencia de instrumentos",
+      "es_titulo": false,
+      "id": "u13_p46",
+      "indice": 46,
+      "inicio_s": 1324.78,
+      "fin_s": 1363.25,
+      "tiempo_fmt": "22:05",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El policy mix, analizado por Flanagan, Uyarra y Laranja (2011), se refiere al conjunto de instrumentos de política que actúan de forma simultánea y que, por su interacción, pueden producir efectos que no son simplemente la suma de sus partes. Una política de incentivos fiscales, por ejemplo, puede ser poco efectiva si las empresas carecen de capacidades tecnológicas; a su vez, un programa de cooperación universidad-empresa puede fracasar si la regulación dificulta el intercambio de conocimiento. De esta forma, el policy mix obliga a pasar de una visión fragmentada a una visión integrada del diseño y la evaluación de políticas.",
+      "pagina_inicio": 7,
+      "pagina_fin": 8,
+      "paginas": [
+        7,
+        8
+      ],
+      "seccion": "4.2. Policy mix y coherencia de instrumentos",
+      "es_titulo": false,
+      "id": "u13_p47",
+      "indice": 47,
+      "inicio_s": 1363.25,
+      "fin_s": 1398.94,
+      "tiempo_fmt": "22:43",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Uno de los aportes más importantes de este enfoque es mostrar que la efectividad de una política no depende únicamente de sus características intrínsecas, sino de cómo se inserta en un entramado institucional ya existente. Esto incluye la complementariedad entre instrumentos, pero también sus posibles contradicciones, redundancias o lagunas. Por ejemplo, un país puede contar con sólidas infraestructuras científicas pero carecer de esquemas de transferencia de conocimiento adecuados; o puede promover la investigación básica sin articular mecanismos para conectar esa investigación con la sociedad.",
+      "pagina_inicio": 8,
+      "pagina_fin": 8,
+      "paginas": [
+        8
+      ],
+      "seccion": "4.2. Policy mix y coherencia de instrumentos",
+      "es_titulo": false,
+      "id": "u13_p48",
+      "indice": 48,
+      "inicio_s": 1398.94,
+      "fin_s": 1432.54,
+      "tiempo_fmt": "23:19",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El análisis del policy mix ha ganado relevancia en la última década, especialmente en el contexto europeo, donde se reconoce que los grandes desafíos —como la descarbonización o la digitalización— exigen políticas multidimensionales que actúen simultáneamente sobre la oferta de conocimiento, la demanda de innovación, las capacidades institucionales y los marcos regulatorios. Desde esta perspectiva, diseñar un buen policy mix implica no solo seleccionar instrumentos adecuados, sino asegurar que estos se encuentren alineados con una visión estratégica compartida y con una coordinación institucional efectiva.",
+      "pagina_inicio": 8,
+      "pagina_fin": 8,
+      "paginas": [
+        8
+      ],
+      "seccion": "4.2. Policy mix y coherencia de instrumentos",
+      "es_titulo": false,
+      "id": "u13_p49",
+      "indice": 49,
+      "inicio_s": 1432.54,
+      "fin_s": 1467.79,
+      "tiempo_fmt": "23:53",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El desarrollo de vacunas frente a la COVID-19 permite ilustrar esta combinación: a la financiación de investigación básica y aplicada se sumaron inversiones en ensayos y producción, procedimientos regulatorios y acuerdos de compra anticipada. Ninguno de estos instrumentos explica por sí solo el resultado; su interacción permite comprender cómo se redujeron riesgos y se movilizaron capacidades.",
+      "pagina_inicio": 8,
+      "pagina_fin": 8,
+      "paginas": [
+        8
+      ],
+      "seccion": "4.2. Policy mix y coherencia de instrumentos",
+      "es_titulo": false,
+      "id": "u13_p50",
+      "indice": 50,
+      "inicio_s": 1467.79,
+      "fin_s": 1491.41,
+      "tiempo_fmt": "24:28",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "4.3. Ecosistemas y sistemas de innovación.",
+      "pagina_inicio": 8,
+      "pagina_fin": 8,
+      "paginas": [
+        8
+      ],
+      "seccion": "4.3. Ecosistemas y sistemas de innovación",
+      "es_titulo": true,
+      "id": "u13_p51",
+      "indice": 51,
+      "inicio_s": 1491.41,
+      "fin_s": 1495.66,
+      "tiempo_fmt": "24:51",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El enfoque de sistemas de innovación se ha consolidado como uno de los marcos conceptuales más influyentes a nivel internacional para orientar las políticas de ciencia, tecnología e innovación. Entre sus referencias clásicas se encuentran Freeman (1987), Lundvall (1992) y Nelson (1993). Su origen se encuentra en la economía evolucionista y en estudios de innovación que pusieron de manifiesto que la innovación no es un proceso individual ni lineal, sino una dinámica colectiva que emerge de las interacciones entre múltiples actores: empresas, universidades, centros tecnológicos, gobiernos, organismos reguladores y usuarios. La clave del enfoque reside en entender la innovación como resultado de un sistema y no como una actividad aislada.",
+      "pagina_inicio": 8,
+      "pagina_fin": 8,
+      "paginas": [
+        8
+      ],
+      "seccion": "4.3. Ecosistemas y sistemas de innovación",
+      "es_titulo": false,
+      "id": "u13_p52",
+      "indice": 52,
+      "inicio_s": 1495.66,
+      "fin_s": 1537.27,
+      "tiempo_fmt": "24:56",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Un sistema de innovación está formado por componentes —los actores e instituciones—, por las relaciones que se establecen entre ellos y por las funciones que desempeñan. Aunque esta definición pueda parecer sencilla, su aplicación ha permitido analizar fenómenos complejos como la transferencia de conocimiento, la acumulación de capacidades tecnológicas, la articulación institucional o las desigualdades estructurales entre regiones. Las diferencias entre sistemas nacionales, regionales, sectoriales y tecnológicos de innovación han sido objeto de numerosos estudios que muestran cómo la historia, la estructura productiva, la cultura organizativa y las instituciones moldean profundamente los procesos innovadores.",
+      "pagina_inicio": 8,
+      "pagina_fin": 9,
+      "paginas": [
+        8,
+        9
+      ],
+      "seccion": "4.3. Ecosistemas y sistemas de innovación",
+      "es_titulo": false,
+      "id": "u13_p53",
+      "indice": 53,
+      "inicio_s": 1537.27,
+      "fin_s": 1578.58,
+      "tiempo_fmt": "25:37",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Una de las fortalezas de este enfoque es su carácter holístico. Permite integrar dimensiones económicas, sociales y políticas, reconociendo que la innovación se sustenta tanto en infraestructuras científicas como en relaciones sociales, rutinas organizativas, marcos regulatorios y capacidades empresariales. También destaca que los fallos relevantes no son únicamente los fallos de mercado, sino los fallos sistémicos derivados de debilidades de coordinación, ausencia de conexiones, falta de capacidades o rigideces institucionales. Esta perspectiva resulta especialmente útil en países con estructuras productivas heterogéneas, como muchos de América Latina, donde la brecha entre ciencia e industria no se explica solamente por incentivos económicos, sino por la falta de interacciones estables y de capacidades tecnológicas acumuladas.",
+      "pagina_inicio": 9,
+      "pagina_fin": 9,
+      "paginas": [
+        9
+      ],
+      "seccion": "4.3. Ecosistemas y sistemas de innovación",
+      "es_titulo": false,
+      "id": "u13_p54",
+      "indice": 54,
+      "inicio_s": 1578.58,
+      "fin_s": 1627.49,
+      "tiempo_fmt": "26:19",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El enfoque de sistemas de innovación ha evolucionado hacia nociones más recientes como los ecosistemas de innovación, que añaden una dimensión de flexibilidad y diversidad en las interacciones entre actores. Estos ecosistemas destacan el papel de los entornos colaborativos, los espacios de experimentación, la emergencia de nuevas formas de emprendimiento y la importancia de los contextos urbanos como núcleos de creatividad y dinamismo tecnológico. En todos los casos, la idea central es la misma: la innovación emerge de conexiones, no de esfuerzos aislados.",
+      "pagina_inicio": 9,
+      "pagina_fin": 9,
+      "paginas": [
+        9
+      ],
+      "seccion": "4.3. Ecosistemas y sistemas de innovación",
+      "es_titulo": false,
+      "id": "u13_p55",
+      "indice": 55,
+      "inicio_s": 1627.49,
+      "fin_s": 1660.25,
+      "tiempo_fmt": "27:07",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "4.4. Sistemas de asesoramiento científico.",
+      "pagina_inicio": 9,
+      "pagina_fin": 9,
+      "paginas": [
+        9
+      ],
+      "seccion": "4.4. Sistemas de asesoramiento científico",
+      "es_titulo": true,
+      "id": "u13_p56",
+      "indice": 56,
+      "inicio_s": 1660.25,
+      "fin_s": 1664.62,
+      "tiempo_fmt": "27:40",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El asesoramiento científico constituye una de las principales expresiones de la ciencia para la política. Su función es proporcionar conocimiento pertinente para decisiones públicas, explicitar qué se sabe, qué incertidumbres persisten y qué consecuencias cabe esperar de distintas alternativas. No debe confundirse con la decisión política: establecer un nivel aceptable de riesgo o distribuir recursos entre grupos sociales exige juicios de valor que no se resuelven exclusivamente mediante evidencia científica.",
+      "pagina_inicio": 9,
+      "pagina_fin": 9,
+      "paginas": [
+        9
+      ],
+      "seccion": "4.4. Sistemas de asesoramiento científico",
+      "es_titulo": false,
+      "id": "u13_p57",
+      "indice": 57,
+      "inicio_s": 1664.62,
+      "fin_s": 1694.18,
+      "tiempo_fmt": "27:45",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Los sistemas de asesoramiento adoptan formas institucionales diversas. Una primera distinción atiende a su destinatario. El asesoramiento al Ejecutivo apoya el diseño y la implementación de políticas, la planificación estratégica y la gestión de crisis. Puede organizarse mediante una figura individual, como el Government Chief Scientific Adviser británico, o mediante consejos y comités colegiados. En Estados Unidos coexisten la Office of Science and Technology Policy (OSTP), en la estructura presidencial, y órganos colegiados como el President’s Council of Advisors on Science and Technology (PCAST). En los Países Bajos, el WRR ofrece análisis estratégicos al Gobierno. Estos modelos no son excluyentes: una misma administración puede recurrir a todos ellos.",
+      "pagina_inicio": 9,
+      "pagina_fin": 9,
+      "paginas": [
+        9
+      ],
+      "seccion": "4.4. Sistemas de asesoramiento científico",
+      "es_titulo": false,
+      "id": "u13_p58",
+      "indice": 58,
+      "inicio_s": 1694.18,
+      "fin_s": 1743.31,
+      "tiempo_fmt": "28:14",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "El asesoramiento al Legislativo tiene como destinatarios a los parlamentarios y sus comisiones. Se orienta a informar la elaboración de leyes, la deliberación y el control de la acción gubernamental. Entre sus ejemplos se encuentran POST en el Parlamento británico, OPECST en Francia, STOA en el Parlamento Europeo y la Oficina C del Congreso de los Diputados español. En Estados Unidos, el Congressional Research Service y la Government Accountability Office, junto con las audiencias parlamentarias, ofrecen distintos canales de acceso a conocimiento experto. La diferencia entre ambos destinatarios no implica que el Ejecutivo solo trabaje a corto plazo ni que el Legislativo carezca de urgencias: lo decisivo es la función institucional que cumple el asesoramiento.",
+      "pagina_inicio": 9,
+      "pagina_fin": 10,
+      "paginas": [
+        9,
+        10
+      ],
+      "seccion": "4.4. Sistemas de asesoramiento científico",
+      "es_titulo": false,
+      "id": "u13_p59",
+      "indice": 59,
+      "inicio_s": 1743.31,
+      "fin_s": 1787.86,
+      "tiempo_fmt": "29:03",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "La pandemia de COVID-19 mostró las dificultades de asesorar cuando la evidencia cambia rápidamente y las decisiones no pueden esperar. Los desacuerdos entre expertos, la comunicación de incertidumbres y la necesidad de preservar la independencia científica son cuestiones centrales de estos sistemas. La calidad del asesoramiento depende tanto de la competencia de los expertos como de la transparencia de sus procedimientos, la gestión de conflictos de interés y la claridad con la que se delimitan sus responsabilidades.",
+      "pagina_inicio": 10,
+      "pagina_fin": 10,
+      "paginas": [
+        10
+      ],
+      "seccion": "4.4. Sistemas de asesoramiento científico",
+      "es_titulo": false,
+      "id": "u13_p60",
+      "indice": 60,
+      "inicio_s": 1787.86,
+      "fin_s": 1817.42,
+      "tiempo_fmt": "29:48",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Pielke (2007) distingue cuatro papeles ideales del científico en su relación con la política. El científico puro produce conocimiento sin participar directamente en la decisión; el árbitro científico responde a preguntas susceptibles de resolución empírica; el defensor de una causa utiliza su conocimiento para promover una opción; y el intermediario honesto amplía y clarifica el conjunto de alternativas disponibles. No son cargos institucionales ni categorías mutuamente excluyentes en la práctica. Su utilidad reside en preguntarnos qué papel desempeña un experto en una situación concreta y si lo hace de forma transparente.",
+      "pagina_inicio": 10,
+      "pagina_fin": 10,
+      "paginas": [
+        10
+      ],
+      "seccion": "4.4. Sistemas de asesoramiento científico",
+      "es_titulo": false,
+      "id": "u13_p61",
+      "indice": 61,
+      "inicio_s": 1817.42,
+      "fin_s": 1853.64,
+      "tiempo_fmt": "30:17",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Imaginemos que un Gobierno debe decidir cómo reducir la contaminación urbana. Un asesor puede estimar los efectos sanitarios de diferentes niveles de exposición, comparar restricciones de tráfico o defender una medida específica. Las tres actuaciones son distintas. La última incorpora una preferencia política que conviene hacer explícita.",
+      "pagina_inicio": 10,
+      "pagina_fin": 10,
+      "paginas": [
+        10
+      ],
+      "seccion": "4.4. Sistemas de asesoramiento científico",
+      "es_titulo": false,
+      "id": "u13_p62",
+      "indice": 62,
+      "inicio_s": 1853.64,
+      "fin_s": 1875.17,
+      "tiempo_fmt": "30:54",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "5. Evaluación de la política científica.",
+      "pagina_inicio": 10,
+      "pagina_fin": 10,
+      "paginas": [
+        10
+      ],
+      "seccion": "5. Evaluación de la política científica",
+      "es_titulo": true,
+      "id": "u13_p63",
+      "indice": 63,
+      "inicio_s": 1875.17,
+      "fin_s": 1878.74,
+      "tiempo_fmt": "31:15",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Evaluar una política científica no equivale a evaluar la actividad de los científicos. Podemos valorar la calidad de un artículo, la productividad de un centro o la eficacia de un programa de financiación, pero cada objeto exige preguntas y criterios diferentes. En el último caso interesa saber si la intervención pública responde al problema que justificó su creación, cómo se ha ejecutado y qué efectos ha producido.",
+      "pagina_inicio": 10,
+      "pagina_fin": 10,
+      "paginas": [
+        10
+      ],
+      "seccion": "5. Evaluación de la política científica",
+      "es_titulo": false,
+      "id": "u13_p64",
+      "indice": 64,
+      "inicio_s": 1878.74,
+      "fin_s": 1903.2,
+      "tiempo_fmt": "31:19",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Tradicionalmente, la evaluación se apoyó en indicadores cuantitativos, como el número de publicaciones, las tasas de citación, las patentes, la inversión en I+D o la participación en redes internacionales. Estos indicadores han sido útiles para describir tendencias generales y comparar sistemas científicos a escala nacional e internacional, pero presentan limitaciones importantes cuando se utilizan como única base para evaluar políticas. En muchos casos, estos indicadores no capturan dimensiones cualitativas esenciales, como la relevancia social de la investigación, la calidad de los procesos colaborativos, la capacidad de absorción tecnológica o el impacto institucional a largo plazo. Además, el uso excesivo de métricas cuantitativas puede inducir comportamientos no deseados, como la orientación excesiva hacia publicaciones en detrimento de otras actividades fundamentales para el sistema científico.",
+      "pagina_inicio": 10,
+      "pagina_fin": 10,
+      "paginas": [
+        10
+      ],
+      "seccion": "5. Evaluación de la política científica",
+      "es_titulo": false,
+      "id": "u13_p65",
+      "indice": 65,
+      "inicio_s": 1903.2,
+      "fin_s": 1956.84,
+      "tiempo_fmt": "31:43",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Podemos distinguir tres momentos de evaluación. La evaluación ex ante examina la pertinencia y el diseño antes de poner en marcha la intervención. La evaluación intermedia analiza su implementación y permite introducir ajustes. La evaluación ex post estudia resultados, impactos, eficiencia y consecuencias no previstas. Por ejemplo, ante un programa de ayudas a la contratación de investigadores, interesa saber primero si existe una necesidad no cubierta, después si las ayudas llegan a sus destinatarios y, finalmente, si han generado empleo investigador estable.",
+      "pagina_inicio": 10,
+      "pagina_fin": 11,
+      "paginas": [
+        10,
+        11
+      ],
+      "seccion": "5. Evaluación de la política científica",
+      "es_titulo": false,
+      "id": "u13_p66",
+      "indice": 66,
+      "inicio_s": 1956.84,
+      "fin_s": 1991.35,
+      "tiempo_fmt": "32:37",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Este ejemplo introduce la adicionalidad: qué actividades o resultados se han producido gracias al apoyo público que no se habrían producido sin él. Contabilizar contratos financiados no basta para establecer ese efecto, pues algunas contrataciones podrían haberse realizado igualmente. Cuando es viable, la comparación con grupos o situaciones contrafactuales ayuda a estimarlo.",
+      "pagina_inicio": 11,
+      "pagina_fin": 11,
+      "paginas": [
+        11
+      ],
+      "seccion": "5. Evaluación de la política científica",
+      "es_titulo": false,
+      "id": "u13_p67",
+      "indice": 67,
+      "inicio_s": 1991.35,
+      "fin_s": 2013.72,
+      "tiempo_fmt": "33:11",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Por esta razón, durante los últimos años ha cobrado fuerza un enfoque más amplio de evaluación que combina métodos cuantitativos con metodologías cualitativas. Este enfoque reconoce que la ciencia y la innovación son procesos complejos que no pueden reducirse a cifras, y que requieren ser analizados mediante estudios de caso, entrevistas, análisis institucional, observación de prácticas y evaluación participativa. La integración de estas metodologías permite obtener una visión más completa del funcionamiento de las políticas, identificar barreras invisibles, analizar dinámicas organizativas y comprender cómo interactúan los distintos actores del sistema. En muchos contextos, este tipo de análisis ha sido fundamental para revelar problemas que no aparecen en los indicadores cuantitativos tradicionales, como la falta de coordinación entre instituciones, la existencia de culturas organizativas resistentes al cambio o la ausencia de capacidades técnicas para aprovechar la financiación disponible.",
+      "pagina_inicio": 11,
+      "pagina_fin": 11,
+      "paginas": [
+        11
+      ],
+      "seccion": "5. Evaluación de la política científica",
+      "es_titulo": false,
+      "id": "u13_p68",
+      "indice": 68,
+      "inicio_s": 2013.72,
+      "fin_s": 2070.0,
+      "tiempo_fmt": "33:34",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Además de esta ampliación metodológica, la evaluación ha experimentado un giro conceptual hacia modelos orientados al aprendizaje. En lugar de concebir la evaluación como un mecanismo de control o auditoría, estos modelos la interpretan como una herramienta para generar conocimiento útil para la acción pública. La evaluación, desde esta perspectiva, se convierte en un proceso continuo de reflexión que permite ajustar instrumentos, identificar fallos sistémicos, fortalecer capacidades institucionales y adaptar la política a nuevos desafíos. Este enfoque es especialmente relevante en contextos donde las políticas deben responder a problemas dinámicos y cambiantes, como las transiciones energéticas, las crisis sanitarias o el desarrollo de tecnologías emergentes. La evaluación orientada al aprendizaje contribuye a que las políticas no queden rígidamente vinculadas a objetivos iniciales, sino que evolucionen de manera flexible y sensible a la realidad del sistema.",
+      "pagina_inicio": 11,
+      "pagina_fin": 11,
+      "paginas": [
+        11
+      ],
+      "seccion": "5. Evaluación de la política científica",
+      "es_titulo": false,
+      "id": "u13_p69",
+      "indice": 69,
+      "inicio_s": 2070.0,
+      "fin_s": 2126.06,
+      "tiempo_fmt": "34:30",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Por otro lado, la evaluación adquiere también una dimensión política. Evaluar implica decidir qué se considera valioso, qué impactos se priorizan y qué criterios determinan el éxito o el fracaso de una intervención. En este sentido, la evaluación nunca es completamente neutral: está atravesada por valores, visiones de futuro y concepciones implícitas sobre el papel de la ciencia en la sociedad. Por ello, en los últimos años ha ganado importancia la transparencia en los procesos evaluativos, la participación de distintos actores —incluidos investigadores, responsables políticos, empresas y ciudadanía— y la inclusión de perspectivas diversas que permitan debatir abiertamente sobre los objetivos y prioridades del sistema. Esta democratización de la evaluación contribuye a reforzar su legitimidad y a evitar que las decisiones queden monopolizadas por criterios tecnocráticos o por intereses particulares.",
+      "pagina_inicio": 11,
+      "pagina_fin": 11,
+      "paginas": [
+        11
+      ],
+      "seccion": "5. Evaluación de la política científica",
+      "es_titulo": false,
+      "id": "u13_p70",
+      "indice": 70,
+      "inicio_s": 2126.06,
+      "fin_s": 2178.94,
+      "tiempo_fmt": "35:26",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "La evaluación puede servir tanto para rendir cuentas como para aprender y modificar las intervenciones. Conviene distinguir entre el seguimiento de indicadores, que describe la evolución del programa, y la evaluación de sus efectos, que exige examinar hasta qué punto los cambios observados pueden atribuirse a la política. En sistemas complejos no siempre será posible aislar causalmente todos los efectos, pero explicitar esa limitación es parte del rigor evaluativo.",
+      "pagina_inicio": 11,
+      "pagina_fin": 12,
+      "paginas": [
+        11,
+        12
+      ],
+      "seccion": "5. Evaluación de la política científica",
+      "es_titulo": false,
+      "id": "u13_p71",
+      "indice": 71,
+      "inicio_s": 2178.94,
+      "fin_s": 2206.27,
+      "tiempo_fmt": "36:19",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "6. Retos actuales en la política científica.",
+      "pagina_inicio": 12,
+      "pagina_fin": 12,
+      "paginas": [
+        12
+      ],
+      "seccion": "6. Retos actuales en la política científica",
+      "es_titulo": true,
+      "id": "u13_p72",
+      "indice": 72,
+      "inicio_s": 2206.27,
+      "fin_s": 2210.09,
+      "tiempo_fmt": "36:46",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Los retos actuales de la política científica afectan tanto a las prioridades de investigación como a las condiciones institucionales en que se produce y utiliza el conocimiento. Nos detendremos en cuatro ámbitos: las transiciones socioecológicas, la gobernanza tecnológica, las desigualdades internacionales y las relaciones entre ciencia y ciudadanía.",
+      "pagina_inicio": 12,
+      "pagina_fin": 12,
+      "paginas": [
+        12
+      ],
+      "seccion": "6. Retos actuales en la política científica",
+      "es_titulo": false,
+      "id": "u13_p73",
+      "indice": 73,
+      "inicio_s": 2210.09,
+      "fin_s": 2230.54,
+      "tiempo_fmt": "36:50",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Uno de los retos centrales es el de las transiciones socioecológicas. La crisis climática, la pérdida de biodiversidad, la degradación del suelo o la necesidad de transformar sistemas energéticos y productivos exigen una ciencia capaz de generar conocimiento relevante para la toma de decisiones y, al mismo tiempo, una política científica que pueda integrar ese conocimiento en procesos de cambio estructural. Estas transiciones requieren enfoques interdisciplinarios que combinen ciencias naturales, sociales y humanas; necesitan mecanismos de colaboración entre universidades, gobiernos, empresas y ciudadanía; y dependen de sistemas de innovación orientados hacia objetivos de sostenibilidad y justicia social. La ciencia ya no puede limitarse a describir problemas: debe contribuir activamente a la construcción de soluciones, en interacción con otros actores del sistema. Esto implica una reconfiguración de las prioridades científicas, una mayor orientación hacia la resolución de problemas complejos y una gobernanza sensible a los valores y expectativas sociales.",
+      "pagina_inicio": 12,
+      "pagina_fin": 12,
+      "paginas": [
+        12
+      ],
+      "seccion": "6. Retos actuales en la política científica",
+      "es_titulo": false,
+      "id": "u13_p74",
+      "indice": 74,
+      "inicio_s": 2230.54,
+      "fin_s": 2291.42,
+      "tiempo_fmt": "37:11",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "La gobernanza de tecnologías emergentes constituye un segundo ámbito crítico. El desarrollo acelerado de tecnologías como la inteligencia artificial, la biotecnología avanzada, la edición genética o los sistemas de datos masivos plantea dilemas éticos, económicos y políticos que superan los marcos regulatorios tradicionales. La velocidad del cambio tecnológico genera tensiones entre los ciclos de avance científico y los tiempos más lentos de la política y la regulación. La política científica debe ser capaz de anticipar riesgos, promover marcos regulatorios flexibles y proteger valores fundamentales como la privacidad, la igualdad, la seguridad o la dignidad humana. La experiencia reciente demuestra que una gobernanza efectiva requiere no solo conocimientos técnicos, sino también capacidad para gestionar la incertidumbre, transparentar decisiones, involucrar a distintos actores y generar confianza pública en las instituciones.",
+      "pagina_inicio": 12,
+      "pagina_fin": 12,
+      "paginas": [
+        12
+      ],
+      "seccion": "6. Retos actuales en la política científica",
+      "es_titulo": false,
+      "id": "u13_p75",
+      "indice": 75,
+      "inicio_s": 2291.42,
+      "fin_s": 2346.02,
+      "tiempo_fmt": "38:11",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Otro reto relevante es el de la internacionalización y la persistente desigualdad en la producción y uso del conocimiento. La ciencia se ha globalizado intensamente, favoreciendo redes de investigación cada vez más amplias y colaboraciones internacionales decisivas para afrontar problemas globales. Sin embargo, junto con esta apertura, las desigualdades estructurales se han intensificado: ciertas regiones concentran recursos, infraestructuras, talento y capacidad institucional, mientras que otras enfrentan dificultades crónicas para sostener sistemas científicos robustos. Esta brecha no es solo económica, sino también epistémica: determina qué temas son investigados, quién define las agendas científicas y qué conocimientos se consideran legítimos. Para las políticas científicas, este escenario plantea el desafío de fortalecer capacidades locales, fomentar la cooperación internacional en términos más equitativos y promover una circulación del conocimiento que no reproduzca jerarquías globales.",
+      "pagina_inicio": 12,
+      "pagina_fin": 12,
+      "paginas": [
+        12
+      ],
+      "seccion": "6. Retos actuales en la política científica",
+      "es_titulo": false,
+      "id": "u13_p76",
+      "indice": 76,
+      "inicio_s": 2346.02,
+      "fin_s": 2403.43,
+      "tiempo_fmt": "39:06",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "A estos desafíos se suma un cambio profundo en las expectativas sociales hacia la ciencia. La ciudadanía demanda mayor transparencia, participación y responsabilidad por parte del sistema científico. Las controversias públicas, la desinformación, la polarización y las variaciones en la confianza hacia distintas instituciones y ámbitos científicos han puesto de relieve la necesidad de fortalecer la comunicación pública de la ciencia y de diseñar políticas que incorporen mecanismos deliberativos, espacios de diálogo y herramientas para la participación significativa de distintos grupos sociales. La ciencia ya no puede ser presentada como un conjunto de hechos indiscutibles, sino como un proceso complejo que requiere ser explicado, contextualizado y debatido en el espacio público.",
+      "pagina_inicio": 13,
+      "pagina_fin": 13,
+      "paginas": [
+        13
+      ],
+      "seccion": "6. Retos actuales en la política científica",
+      "es_titulo": false,
+      "id": "u13_p77",
+      "indice": 77,
+      "inicio_s": 2403.43,
+      "fin_s": 2447.78,
+      "tiempo_fmt": "40:03",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "A estos retos se añade la creciente tensión entre cooperación científica internacional y seguridad económica. El informe de la OCDE (2025) analiza cómo la competencia geopolítica y las políticas de seguridad de la investigación obligan a revisar los equilibrios entre apertura, colaboración y protección de conocimientos estratégicos.",
+      "pagina_inicio": 13,
+      "pagina_fin": 13,
+      "paginas": [
+        13
+      ],
+      "seccion": "6. Retos actuales en la política científica",
+      "es_titulo": false,
+      "id": "u13_p78",
+      "indice": 78,
+      "inicio_s": 2447.78,
+      "fin_s": 2466.67,
+      "tiempo_fmt": "40:48",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "7. Conclusiones.",
+      "pagina_inicio": 13,
+      "pagina_fin": 13,
+      "paginas": [
+        13
+      ],
+      "seccion": "7. Conclusiones",
+      "es_titulo": true,
+      "id": "u13_p79",
+      "indice": 79,
+      "inicio_s": 2466.67,
+      "fin_s": 2469.12,
+      "tiempo_fmt": "41:07",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Los marcos estudiados a lo largo de este documento no se suceden como etapas que se anulan unas a otras. En una misma política pueden coexistir financiación de ciencia básica, instrumentos destinados a corregir fallos de mercado, iniciativas de articulación de sistemas de innovación y mecanismos de participación pública. La cuestión es identificar qué problema pretende resolver cada instrumento y qué supuestos justifican su elección.",
+      "pagina_inicio": 13,
+      "pagina_fin": 13,
+      "paginas": [
+        13
+      ],
+      "seccion": "7. Conclusiones",
+      "es_titulo": false,
+      "id": "u13_p80",
+      "indice": 80,
+      "inicio_s": 2469.12,
+      "fin_s": 2494.66,
+      "tiempo_fmt": "41:09",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Desde una perspectiva CTS, interesa además examinar quién define las prioridades, qué conocimientos se consideran relevantes y cómo se distribuyen los beneficios y riesgos del desarrollo tecnocientífico. La distinción entre política para la ciencia y ciencia para la política permite recuperar las dos direcciones de esta relación: las decisiones públicas configuran las condiciones de producción del conocimiento y este, a su vez, informa las decisiones colectivas.",
+      "pagina_inicio": 13,
+      "pagina_fin": 13,
+      "paginas": [
+        13
+      ],
+      "seccion": "7. Conclusiones",
+      "es_titulo": false,
+      "id": "u13_p81",
+      "indice": 81,
+      "inicio_s": 2494.66,
+      "fin_s": 2521.25,
+      "tiempo_fmt": "41:35",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Como reflexión final, os proponemos pensar en una política científica concreta de vuestro país o región. ¿Qué concepción de la relación entre ciencia, tecnología y sociedad subyace a ella? ¿Qué actores intervienen en su diseño? ¿Qué evidencias permitirían valorar sus resultados? Estas preguntas permiten utilizar los marcos conceptuales como herramientas de análisis, más allá de su mera definición.",
+      "pagina_inicio": 13,
+      "pagina_fin": 13,
+      "paginas": [
+        13
+      ],
+      "seccion": "7. Conclusiones",
+      "es_titulo": false,
+      "id": "u13_p82",
+      "indice": 82,
+      "inicio_s": 2521.25,
+      "fin_s": 2547.29,
+      "tiempo_fmt": "42:01",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    },
+    {
+      "texto": "Fin del audiolibro del Módulo 4, Unidad 3: Herramientas conceptuales de la política científica.",
+      "pagina_inicio": 13,
+      "pagina_fin": 13,
+      "paginas": [
+        13
+      ],
+      "seccion": "7. Conclusiones",
+      "es_titulo": false,
+      "id": "u13_p83",
+      "indice": 83,
+      "inicio_s": 2547.29,
+      "fin_s": 2553.86,
+      "tiempo_fmt": "42:27",
+      "precision_tiempo": "generado_por_segmento",
+      "nota_precision": "Marca calculada a partir del audio generado para este fragmento."
+    }
+  ],
+  "evaluacion": {
+    "orales": [
+      {
+        "id": "u13_o1",
+        "pregunta": "Explica la distinción de Harvey Brooks entre política para la ciencia y ciencia para la política, y da un ejemplo de cada una.",
+        "pagina": 1,
+        "paginas_ref": "Página 1",
+        "seccion": "1. Introducción",
+        "respuesta_modelo": "La política para la ciencia (policy for science) comprende las decisiones públicas que organizan y financian la investigación (infraestructuras, formación, prioridades), como una convocatoria sobre contaminación atmosférica. La ciencia para la política (science for policy) es el uso del conocimiento científico para informar decisiones públicas en salud, energía o medio ambiente, como un informe técnico que fija límites de emisiones.",
+        "ideas_rubrica": [
+          {
+            "id": "u13_o1_i1",
+            "titulo": "Política para la ciencia (policy for science)",
+            "detalle": "Decisiones públicas que organizan, financian y priorizan el sistema de investigación e infraestructuras.",
+            "pagina": 1,
+            "pistas": [
+              "policy for science",
+              "financiar",
+              "infraestructuras",
+              "prioridades",
+              "convocatoria"
+            ]
+          },
+          {
+            "id": "u13_o1_i2",
+            "titulo": "Ciencia para la política (science for policy)",
+            "detalle": "Uso del conocimiento científico y del asesoramiento para fundamentar decisiones públicas y regulaciones.",
+            "pagina": 1,
+            "pistas": [
+              "science for policy",
+              "decisiones publicas",
+              "asesoramiento",
+              "informe",
+              "emisiones"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u13_o2",
+        "pregunta": "¿Qué diferencia el modelo lineal de la ciencia de la política orientada por misiones contemporánea (Mazzucato / Horizonte Europa)?",
+        "pagina": 3,
+        "paginas_ref": "Páginas 2–3",
+        "seccion": "2.2. La política científica orientada por misiones",
+        "respuesta_modelo": "El modelo lineal representa una secuencia unidireccional desde investigación básica hacia aplicada, desarrollo y comercialización. La política orientada por misiones parte de un propósito estratégico concreto (como neutralidad climática o cáncer), no presupone una secuencia fija y combina investigación básica y aplicada, regulación, financiación, alianzas y cambios en prácticas sociales.",
+        "ideas_rubrica": [
+          {
+            "id": "u13_o2_i1",
+            "titulo": "Secuencia y límites del modelo lineal",
+            "detalle": "Asociado al contexto de Vannevar Bush (1945) aunque Godin (2006) precisa que no lo formuló explícitamente; simplifica procesos que en realidad son interactivos.",
+            "pagina": 2,
+            "pistas": [
+              "lineal",
+              "basica",
+              "aplicada",
+              "bush",
+              "godin",
+              "secuencial"
+            ]
+          },
+          {
+            "id": "u13_o2_i2",
+            "titulo": "Lógica de las misiones contemporáneas",
+            "detalle": "Parten de un desafío social concreto, articulan múltiples actores y políticas, y requieren cambios institucionales y sociales (Horizonte Europa).",
+            "pagina": 3,
+            "pistas": [
+              "misiones",
+              "objetivo estrategico",
+              "mazzucato",
+              "horizonte europa",
+              "practicas sociales"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u13_o3",
+        "pregunta": "¿En qué se diferencian la justificación neoclásica (fallos de mercado) y la evolucionista (fallos sistémicos) para la intervención pública en CTI?",
+        "pagina": 4,
+        "paginas_ref": "Página 4",
+        "seccion": "2.3. Economía del cambio tecnológico",
+        "respuesta_modelo": "La economía neoclásica (Arrow, 1962) justifica la intervención por fallos de mercado: incertidumbre e imposibilidad de apropiarse de todos los beneficios del conocimiento generan subinversión privada. El enfoque evolucionista (Nelson y Winter, 1982) ve la innovación como dinámica, dependiente de trayectorias y rutinas, y justifica la política por fallos sistémicos: desconexión entre actores, falta de capacidades tecnológicas o debilidad institucional, clave en América Latina.",
+        "ideas_rubrica": [
+          {
+            "id": "u13_o3_i1",
+            "titulo": "Fallos de mercado (enfoque neoclásico)",
+            "detalle": "Arrow (1962): incertidumbre y baja apropiabilidad causan inversión privada inferior a la socialmente deseable.",
+            "pagina": 4,
+            "pistas": [
+              "arrow",
+              "fallos de mercado",
+              "apropiarse",
+              "incertidumbre",
+              "subvenciones"
+            ]
+          },
+          {
+            "id": "u13_o3_i2",
+            "titulo": "Fallos sistémicos (enfoque evolucionista)",
+            "detalle": "Nelson y Winter (1982): tecnología endógena, rutinas, aprendizaje y necesidad de fortalecer vínculos y capacidades locales.",
+            "pagina": 4,
+            "pistas": [
+              "nelson",
+              "winter",
+              "sistemicos",
+              "capacidades",
+              "articulacion",
+              "america latina"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u13_o4",
+        "pregunta": "Explica los cuatro principios de la Investigación e Innovación Responsables (RRI) y qué aporta el concepto de policy mix.",
+        "pagina": 7,
+        "paginas_ref": "Páginas 7–8",
+        "seccion": "4.1. Investigación e Innovación Responsables (RRI)",
+        "respuesta_modelo": "Stilgoe, Owen y Macnaghten (2013) definen cuatro principios de RRI: anticipación de impactos, reflexividad sobre supuestos, inclusión de actores no expertos y capacidad de respuesta para reorientar proyectos. Por su parte, el policy mix (Flanagan, Uyarra y Laranja, 2011) analiza la interacción simultánea de múltiples instrumentos —financiación, regulación, compras públicas— buscando coherencia y evitando contradicciones, como ocurrió en las vacunas contra la COVID-19.",
+        "ideas_rubrica": [
+          {
+            "id": "u13_o4_i1",
+            "titulo": "Cuatro principios de RRI",
+            "detalle": "Anticipación, reflexividad, inclusión y capacidad de respuesta para alinear ciencia y valores sociales.",
+            "pagina": 7,
+            "pistas": [
+              "anticipacion",
+              "reflexividad",
+              "inclusion",
+              "capacidad de respuesta",
+              "rri"
+            ]
+          },
+          {
+            "id": "u13_o4_i2",
+            "titulo": "Coherencia e interacción en el policy mix",
+            "detalle": "Los instrumentos interactúan en un entramado institucional existente y producen efectos que no son la mera suma de sus partes.",
+            "pagina": 8,
+            "pistas": [
+              "policy mix",
+              "coherencia",
+              "instrumentos",
+              "interaccion",
+              "vacunas",
+              "covid"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "u13_o5",
+        "pregunta": "¿Cuáles son los cuatro papeles del científico ante la política según Pielke (2007) y qué papel cumple la adicionalidad en la evaluación?",
+        "pagina": 10,
+        "paginas_ref": "Páginas 10–11",
+        "seccion": "4.4. Sistemas de asesoramiento científico",
+        "respuesta_modelo": "Pielke distingue cuatro papeles ideales: científico puro, árbitro científico, defensor de una causa e intermediario honesto (que amplía y clarifica alternativas). En evaluación, distinguir momentos ex ante, intermedia y ex post permite medir la adicionalidad: qué resultados se produjeron gracias al apoyo público que no habrían ocurrido sin él, idealmente contrastando con situaciones contrafactuales.",
+        "ideas_rubrica": [
+          {
+            "id": "u13_o5_i1",
+            "titulo": "Cuatro papeles de Pielke (2007)",
+            "detalle": "Científico puro, árbitro científico, defensor de una causa e intermediario honesto; su valor es hacer transparente el rol asumido.",
+            "pagina": 10,
+            "pistas": [
+              "pielke",
+              "cientifico puro",
+              "arbitro",
+              "defensor",
+              "intermediario honesto"
+            ]
+          },
+          {
+            "id": "u13_o5_i2",
+            "titulo": "Adicionalidad y momentos de evaluación",
+            "detalle": "Evaluación ex ante, intermedia y ex post; la adicionalidad separa el efecto atribuible a la política pública mediante contrafactuales.",
+            "pagina": 11,
+            "pistas": [
+              "adicionalidad",
+              "contrafactuales",
+              "ex ante",
+              "intermedia",
+              "ex post"
+            ]
+          }
+        ]
+      }
+    ],
+    "test": [
+      {
+        "pregunta": "¿Qué diferencia la 'política para la ciencia' de la 'ciencia para la política' según Harvey Brooks?",
+        "opciones": [
+          "La primera organiza y financia la investigación; la segunda usa conocimiento científico para informar decisiones públicas.",
+          "La primera se aplica solo a universidades privadas y la segunda solo a empresas tecnológicas.",
+          "Ambas se refieren exclusivamente a la compra pública de tecnología militar."
+        ],
+        "correcta": 0,
+        "pagina": 1,
+        "explicacion": "Policy for science organiza y orienta la investigación (financiación, infraestructuras, prioridades), mientras que science for policy usa evidencia científica para informar decisiones públicas."
+      },
+      {
+        "pregunta": "¿Qué riesgo señala el texto ante la convergencia reciente entre política científica y política de innovación?",
+        "opciones": [
+          "La desaparición completa de los ministerios de ciencia y tecnología.",
+          "La subordinación de la ciencia básica a prioridades de corto plazo y métricas inadecuadas.",
+          "El aumento descontrolado de la autonomía de los laboratorios básicos."
+        ],
+        "correcta": 1,
+        "pagina": 2,
+        "explicacion": "La convergencia puede subordinar la ciencia básica al corto plazo, homogeneizar agendas y adoptar métricas que no capturan bien el valor del conocimiento."
+      },
+      {
+        "pregunta": "¿Qué precisión histórica introduce Godin (2006) sobre el informe Science, the Endless Frontier de Vannevar Bush (1945)?",
+        "opciones": [
+          "Que Bush propuso eliminar la financiación pública de la investigación básica.",
+          "Que el informe no formuló explícitamente la secuencia conocida después como modelo lineal.",
+          "Que el informe fue escrito originalmente para la Unión Europea."
+        ],
+        "correcta": 1,
+        "pagina": 2,
+        "explicacion": "Godin (2006) precisa que Bush defendió la ciencia básica y la autonomía investigadora, pero la secuencia del modelo lineal se consolidó históricamente después."
+      },
+      {
+        "pregunta": "¿En qué se diferencian las cinco misiones de Horizonte Europa (2021–2027) de un antecedente como el programa Apolo?",
+        "opciones": [
+          "Las misiones contemporáneas requieren cambios en prácticas sociales, instituciones y sistemas productivos, no solo un logro tecnológico delimitado.",
+          "Las misiones de Horizonte Europa excluyen la participación ciudadana y la regulación.",
+          "Horizonte Europa sigue estrictamente una secuencia lineal sin experimentación."
+        ],
+        "correcta": 0,
+        "pagina": 3,
+        "explicacion": "A diferencia del objetivo tecnológico delimitado del programa Apolo, misiones como ciudades climáticamente neutras exigen transformar movilidad, vivienda, planificación urbana y hábitos."
+      },
+      {
+        "pregunta": "Según Arrow (1962), ¿qué fallo de mercado justifica la financiación pública de la investigación?",
+        "opciones": [
+          "La ausencia total de universidades en las economías industrializadas.",
+          "La incertidumbre y la dificultad para apropiarse de todos los beneficios del conocimiento generan subinversión privada.",
+          "El exceso de patentes impide que existan empresas privadas."
+        ],
+        "correcta": 1,
+        "pagina": 4,
+        "explicacion": "Para Arrow (1962), la incertidumbre y los problemas de apropiabilidad hacen que la inversión privada en investigación sea inferior a la socialmente deseable."
+      },
+      {
+        "pregunta": "¿Qué añade la economía evolucionista (Nelson y Winter, 1982) a la justificación de las políticas de CTI?",
+        "opciones": [
+          "El concepto de fallos sistémicos: conexiones débiles entre actores, falta de capacidades tecnológicas y debilidad institucional.",
+          "La idea de que la tecnología es siempre exógena y los agentes actúan con racionalidad plena.",
+          "Que los incentivos fiscales por sí solos resuelven cualquier brecha tecnológica."
+        ],
+        "correcta": 0,
+        "pagina": 4,
+        "explicacion": "El enfoque evolucionista entiende la tecnología como endógena y destaca los fallos sistémicos en la articulación entre ciencia, industria, educación y Estado."
+      },
+      {
+        "pregunta": "¿Qué demuestra el estudio clásico de Brian Wynne (1992) sobre los ganaderos de Cumbria tras Chernóbil?",
+        "opciones": [
+          "Que la participación ciudadana debe sustituir la evidencia científica por opiniones.",
+          "Que los saberes locales sobre el territorio y las prácticas pueden contextualizar y mejorar recomendaciones científicas.",
+          "Que las controversias sociotécnicas se resuelven únicamente transmitiendo más datos unidireccionalmente."
+        ],
+        "correcta": 1,
+        "pagina": 6,
+        "explicacion": "El caso de Cumbria muestra que la participación no sustituye la ciencia por opiniones, sino que integra conocimientos locales relevantes que quedan fuera del análisis experto."
+      },
+      {
+        "pregunta": "¿Cuáles son los cuatro principios de Investigación e Innovación Responsables (RRI) sistematizados por Stilgoe, Owen y Macnaghten (2013)?",
+        "opciones": [
+          "Anticipación, reflexividad, inclusión y capacidad de respuesta.",
+          "Rentabilidad, patentamiento, velocidad y centralización.",
+          "Investigación básica, aplicada, desarrollo y comercialización."
+        ],
+        "correcta": 0,
+        "pagina": 7,
+        "explicacion": "Stilgoe, Owen y Macnaghten (2013) estructuran la RRI en anticipación, reflexividad, inclusión y capacidad de respuesta."
+      },
+      {
+        "pregunta": "¿Qué ilustra el desarrollo de vacunas frente a la COVID-19 en el marco del policy mix?",
+        "opciones": [
+          "Que un único incentivo fiscal bastó para producir las vacunas.",
+          "Que la interacción simultánea de financiación, ensayos, regulación y compras anticipadas redujo riesgos y movilizó capacidades.",
+          "Que los instrumentos de política funcionan siempre de forma independiente."
+        ],
+        "correcta": 1,
+        "pagina": 8,
+        "explicacion": "Ningún instrumento explica por sí solo el resultado; fue la interacción coherente entre investigación, producción, regulación y compra anticipada."
+      },
+      {
+        "pregunta": "En la tipología de Pielke (2007), ¿qué caracteriza al 'intermediario honesto' (honest broker)?",
+        "opciones": [
+          "Produce ciencia pura sin ningún contacto con el debate público.",
+          "Promueve activamente una única opción política con su conocimiento.",
+          "Amplía y clarifica el conjunto de alternativas disponibles para quienes deciden."
+        ],
+        "correcta": 2,
+        "pagina": 10,
+        "explicacion": "El intermediario honesto amplía y clarifica el abanico de alternativas disponibles, a diferencia del defensor de una causa que promueve una opción específica."
+      },
+      {
+        "pregunta": "¿Qué mide el concepto de 'adicionalidad' en la evaluación de una política científica?",
+        "opciones": [
+          "El número total de artículos publicados por un investigador en su carrera.",
+          "Las actividades o resultados producidos gracias al apoyo público que no se habrían producido sin él.",
+          "La suma de presupuestos de todos los ministerios de un país."
+        ],
+        "correcta": 1,
+        "pagina": 11,
+        "explicacion": "La adicionalidad evalúa el efecto neto atribuible al apoyo público (idealmente comparado con contrafactuales), más allá de contar contratos o proyectos financiados."
+      },
+      {
+        "pregunta": "¿Qué nueva tensión destaca el informe de la OCDE (2025) entre los retos actuales de la política científica?",
+        "opciones": [
+          "La tensión entre cooperación científica internacional y seguridad económica / geopolítica.",
+          "El fin de la colaboración internacional en todas las disciplinas.",
+          "La sustitución total de la evaluación cualitativa por indicadores de citas."
+        ],
+        "correcta": 0,
+        "pagina": 13,
+        "explicacion": "El informe de la OCDE (2025) analiza cómo la competencia geopolítica y la seguridad de la investigación obligan a equilibrar apertura, colaboración y protección estratégica."
+      }
+    ]
+  }
+}

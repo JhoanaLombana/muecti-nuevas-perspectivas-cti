@@ -1281,10 +1281,12 @@ header {background:repeating-linear-gradient(0deg,transparent 0 5px,#ff41c608 5p
       const grupos = new Map([
         ['Módulo 1 · Historia de la CTI', []],
         ['Módulo 2 · Nuevas perspectivas', []],
-        ['Módulo 3 · Herramientas CTI', []]
+        ['Módulo 3 · Herramientas CTI', []],
+        ['Módulo 4 · Política científica', []]
       ]);
       DATA.unidades.forEach((u, idx) => {
-        const grupo = u.modulo === 3 ? 'Módulo 3 · Herramientas CTI'
+        const grupo = u.modulo === 4 ? 'Módulo 4 · Política científica'
+          : u.modulo === 3 ? 'Módulo 3 · Herramientas CTI'
           : u.modulo_privado ? 'Módulo 1 · Historia de la CTI' : 'Módulo 2 · Nuevas perspectivas';
         const titulo = u.etiqueta ? u.etiqueta + ' · ' + u.titulo_corto
           : u.modulo_privado ? u.titulo_corto : u.numero + '. ' + u.titulo_corto;
@@ -1333,7 +1335,8 @@ header {background:repeating-linear-gradient(0deg,transparent 0 5px,#ff41c608 5p
 
       renderBarraUnidades();
       document.getElementById('badgeParrafos').textContent = u.parrafos.length;
-      document.getElementById('lblUnidadActual').textContent = u.modulo === 3 ? 'Herramientas CTI · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo_privado
+      document.getElementById('lblUnidadActual').textContent = u.modulo === 4 ? 'Módulo 4 · ' + u.etiqueta + ' · ' + u.titulo_corto
+        : u.modulo === 3 ? 'Herramientas CTI · ' + u.etiqueta + ' · ' + u.titulo_corto : u.modulo_privado
         ? 'Historia CTI · Módulo 1: ' + u.titulo_corto : (u.etiqueta ? u.etiqueta + ': ' + u.titulo_corto : `Unidad ${u.numero}: ${u.titulo_corto}`);
       const descarga = document.getElementById('lnkDescargarMp3');
       descarga.href = encodeURI(u.archivo_mp3);
@@ -3700,7 +3703,7 @@ Cita siempre la página correspondiente.`;
           <div class="panel-box" style="display:flex; flex-direction:column; justify-content:space-between; gap:12px;">
             <div>
               <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-                <span class="badge" style="font-size:0.8rem;">${u.modulo === 3 ? 'MÓDULO 3 · ' + escaparHTML(u.etiqueta) : u.modulo_privado ? 'HISTORIA CTI · MÓDULO 1' : u.etiqueta ? escaparHTML(u.etiqueta).toUpperCase() : 'UNIDAD ' + u.numero}</span>
+                <span class="badge" style="font-size:0.8rem;">${u.modulo === 4 ? 'MÓDULO 4 · ' + escaparHTML(u.etiqueta).toUpperCase() : u.modulo === 3 ? 'MÓDULO 3 · ' + escaparHTML(u.etiqueta) : u.modulo_privado ? 'HISTORIA CTI · MÓDULO 1' : u.etiqueta ? escaparHTML(u.etiqueta).toUpperCase() : 'UNIDAD ' + u.numero}</span>
                 <span style="font-size:0.78rem; color:var(--text-muted);">⏱️ ${mins} min · 📦 ${u.tamano_mb} MB · 🎧 ${Array.isArray(u.puntos_verificados_audio) ? u.puntos_verificados_audio.length : (Number(u.puntos_verificados_audio) || 3)} puntos verificados en audio</span>
               </div>
               <h3 style="font-size:1rem; margin-bottom:6px; color:var(--primary);">${escaparHTML(u.titulo_corto)}</h3>
